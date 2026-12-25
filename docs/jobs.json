@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-12-25T07:53:58.460Z",
+ "updatedAt": "2026-12-25T13:00:09.215Z",
  "status": {
   "teampbs": {
    "ok": true,
    "count": 50,
-   "ms": 10283
+   "ms": 8315
   },
   "adp": {
    "ok": true,
    "count": 4,
-   "ms": 2003
+   "ms": 1995
   },
   "bfs": {
    "ok": false,
@@ -19,58 +19,58 @@
   "greenhouse": {
    "ok": true,
    "count": 1,
-   "ms": 452
+   "ms": 496
   },
   "cultivate": {
    "ok": true,
    "count": 3,
-   "ms": 506
+   "ms": 473
   },
   "steppingstones": {
    "ok": true,
    "count": 0,
-   "ms": 732
+   "ms": 821
   },
   "jsearch": {
    "ok": true,
    "count": 442,
-   "ms": 3423
+   "ms": 1063
   },
   "adzuna": {
-   "ok": true,
-   "count": 68,
-   "ms": 12986
+   "ok": false,
+   "count": 0,
+   "error": "503 https://api.adzuna.com/v1/api/jobs/us/search/1?app_id=91329da2&app_key=602c1b0663cf4d401e827f2fc60fe0af&results_per_page=50&what=registered%20behavior%20technician&where=Miami%2C%20FL&distance=40&",
+   "keptFromLastRun": 24
   },
   "linkedin": {
    "ok": true,
-   "count": 32,
-   "ms": 121779
+   "count": 31,
+   "ms": 110264
   },
   "simplyhired": {
    "ok": true,
-   "count": 125,
-   "ms": 164686
+   "count": 129,
+   "ms": 182042
   },
   "talent": {
    "ok": true,
    "count": 0,
-   "ms": 358,
-   "keptFromLastRun": 3
+   "ms": 295
   },
   "jobsora": {
    "ok": true,
    "count": 29,
-   "ms": 12833
+   "ms": 13593
   },
   "craigslist": {
    "ok": true,
    "count": 0,
-   "ms": 3903
+   "ms": 3878
   },
   "jobrapido": {
    "ok": true,
-   "count": 12,
-   "ms": 28001
+   "count": 11,
+   "ms": 28818
   }
  },
  "jobs": [
@@ -666,59 +666,6 @@
    "alsoOn": [
     "Jobrapido"
    ]
-  },
-  {
-   "id": "li-4502429725",
-   "source": "LinkedIn",
-   "sourceKey": "linkedin",
-   "direct": false,
-   "title": "Behavior Technician",
-   "company": "Kyo",
-   "location": "Miami, FL",
-   "area": "miami-dade",
-   "fromMiami": 0,
-   "fromDavie": 21,
-   "payText": "",
-   "payMin": 22,
-   "payMax": 25.5,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [
-    "clinic",
-    "school"
-   ],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "• availability: weekday afternoon availability required (3-7pm)",
-    "3-7pm"
-   ],
-   "posted": "2026-12-17T00:00:00.000Z",
-   "snippet": "Kyo is a leading provider of Applied Behavior Analysis (ABA) therapy, dedicated to empowering children with autism and their families to achieve meaningful outcomes. Since 2005, we have partnered with thousands of families across 11 states, delivering effective, convenient, and child-centric ABA therapy designed around each child’s unique strengths, needs and goals. At Kyo, our mission is rooted in a commitment to making every moment count for the children and families we support.\n Pay Rate: $22.00 - $25.50 per hour\n AS A BEHAVIOR THERAPIST YOU WILL:\n • Use play-based ABA therapy to help child",
-   "url": "https://www.linkedin.com/jobs/view/4502429725",
-   "match": {
-    "pct": 89,
-    "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children",
-     "Developmental disabilities",
-     "Microsoft Office / technology"
-    ],
-    "missing": [
-     "Level 2 background screening"
-    ],
-    "variant": "school",
-    "variantLabel": "School-based"
-   },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
   },
   {
    "id": "jsr-TUZyVHpVSXNCc084SkJoTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV2xoTUZoUU1rNXJlVzVFUTJneFJrTk9hVVZKY1dKS1FscERTbWQ0T0Vwck1WcEdhM1ZrWkRseFZWVlNVbDl2Y0ZSeldGSmxjekpOYjJsU1RYaEpXR1paVjNWeldYRmlVRGsyVFVOaFJ6ZEtia3RFYWpOWGVFcFZXVEJYT1VWdlpWQnJaVGxhWWtFMlUwRTNjME5WWTBkT1pGcFRja3RHV1d4Q01GUnFaMTlIUVdOM1IyY1NGekpJYjJoaExTMVBRM0ZMUmpCUVJWQXdZa3huTkVGM0dpSkJTRTR3UlRkSVJFdFdlVWRKUWpsd1VucGZTQzFSYm5CWFpIcEhNMlZuYlZoMzo3ZjE2MGRlMA",
@@ -1886,51 +1833,6 @@
    "alsoOn": []
   },
   {
-   "id": "li-4487631375",
-   "source": "LinkedIn",
-   "sourceKey": "linkedin",
-   "direct": false,
-   "title": "Behavioral Health Tech - Partial Year (Full Time, Days)",
-   "company": "Nicklaus Children's Health System",
-   "location": "Miami, FL",
-   "area": "miami-dade",
-   "fromMiami": 0,
-   "fromDavie": 21,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-21T00:00:00.000Z",
-   "snippet": "Description\n Job Summary\n Responsible for providing patients with daily living activities. Maintains the environment to ensure the safety of staff, patients, families, and visitors.\n Job Specific Duties\n • Applies collaborative problem solving approach with daily and routine interaction with patients. \n• Assists patients with activities of daily living, personal care, & comfort measures. Assist with certain behavioral interventions and test/procedures under the direction and supervision of RN. \n• Assists RN with patient intake/admission paperwork. \n• Documents significant occurrences, observed",
-   "url": "https://www.linkedin.com/jobs/view/4487631375",
-   "match": {
-    "pct": 71,
-    "covered": [
-     "Behavior intervention plans",
-     "Session notes / documentation",
-     "Crisis / safety / de-escalation",
-     "Experience with children",
-     "Microsoft Office / technology"
-    ],
-    "missing": [
-     "Level 2 background screening",
-     "Adolescents / teens"
-    ],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-18T12:17:09.178Z"
-  },
-  {
    "id": "li-4456294088",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -1957,6 +1859,51 @@
    "posted": "2026-12-06T00:00:00.000Z",
    "snippet": "Description\n • This is a partial year role, working from September until June and off from June until September approximately. \n Job Summary\n Responsible for providing patients with daily living activities. Maintains the environment to ensure the safety of staff, patients, families, and visitors.\n Job Specific Duties\n • Applies collaborative problem solving approach with daily and routine interaction with patients. \n• Assists patients with activities of daily living, personal care, & comfort measures. Assist with certain behavioral interventions and test/procedures under the direction and supe",
    "url": "https://www.linkedin.com/jobs/view/4456294088",
+   "match": {
+    "pct": 71,
+    "covered": [
+     "Behavior intervention plans",
+     "Session notes / documentation",
+     "Crisis / safety / de-escalation",
+     "Experience with children",
+     "Microsoft Office / technology"
+    ],
+    "missing": [
+     "Level 2 background screening",
+     "Adolescents / teens"
+    ],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-18T12:17:09.178Z"
+  },
+  {
+   "id": "li-4487631375",
+   "source": "LinkedIn",
+   "sourceKey": "linkedin",
+   "direct": false,
+   "title": "Behavioral Health Tech - Partial Year (Full Time, Days)",
+   "company": "Nicklaus Children's Health System",
+   "location": "Miami, FL",
+   "area": "miami-dade",
+   "fromMiami": 0,
+   "fromDavie": 21,
+   "payText": "",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-21T00:00:00.000Z",
+   "snippet": "Description\n Job Summary\n Responsible for providing patients with daily living activities. Maintains the environment to ensure the safety of staff, patients, families, and visitors.\n Job Specific Duties\n • Applies collaborative problem solving approach with daily and routine interaction with patients. \n• Assists patients with activities of daily living, personal care, & comfort measures. Assist with certain behavioral interventions and test/procedures under the direction and supervision of RN. \n• Assists RN with patient intake/admission paperwork. \n• Documents significant occurrences, observed",
+   "url": "https://www.linkedin.com/jobs/view/4487631375",
    "match": {
     "pct": 71,
     "covered": [
@@ -2038,7 +1985,7 @@
    "scheduleHints": [],
    "posted": "2026-12-04T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/5718819427521134592/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.0&uuid=usF001a2ac366e801a1b&page_item_id=-109663683",
+   "url": "https://open.app.jobrapido.com/us/5718819427521134592/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.0&uuid=usF001a2ad4ea95c3125&page_item_id=504541821",
    "match": {
     "pct": 100,
     "covered": [
@@ -2074,7 +2021,7 @@
    "scheduleHints": [],
    "posted": "2026-12-02T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/8735487409782784000/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.1&uuid=usF001a2ac366e801a1b&page_item_id=1404032614",
+   "url": "https://open.app.jobrapido.com/us/8735487409782784000/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.1&uuid=usF001a2ad4ea95c3125&page_item_id=1505242913",
    "match": {
     "pct": 100,
     "covered": [
@@ -2110,7 +2057,7 @@
    "scheduleHints": [],
    "posted": "2026-12-03T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/8298747097578995712/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.2&uuid=usF001a2ac366e801a1b&page_item_id=-1228624862",
+   "url": "https://open.app.jobrapido.com/us/8298747097578995712/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.2&uuid=usF001a2ad4ea95c3125&page_item_id=1368118982",
    "match": {
     "pct": 100,
     "covered": [
@@ -2146,7 +2093,7 @@
    "scheduleHints": [],
    "posted": "2026-12-23T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/988500416603881472/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.4&uuid=usF001a2ac366e801a1b&page_item_id=-428174305",
+   "url": "https://open.app.jobrapido.com/us/988500416603881472/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.4&uuid=usF001a2ad4ea95c3125&page_item_id=-1455505693",
    "match": {
     "pct": null,
     "covered": [],
@@ -2155,42 +2102,6 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-25T07:53:58.460Z"
-  },
-  {
-   "id": "jr-3464826277117034496",
-   "source": "Jobrapido",
-   "sourceKey": "jobrapido",
-   "direct": false,
-   "title": "Behavior Technician / RBT (Afternoon Hours)",
-   "company": "ABS Kids",
-   "location": "Miami, FL",
-   "area": "miami-dade",
-   "fromMiami": 0,
-   "fromDavie": 21,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "behavior technician / rbt (afternoon hours)"
-   ],
-   "posted": "2026-12-14T05:00:00.000Z",
-   "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/3464826277117034496/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.5&uuid=usF001a2ac366e801a1b&page_item_id=43830702",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-24T11:30:14.514Z"
   },
   {
    "id": "jr-640016528372137984",
@@ -2216,7 +2127,7 @@
    "scheduleHints": [],
    "posted": "2026-12-14T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/640016528372137984/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.6&uuid=usF001a2ac366e801a1b&page_item_id=-1700297678",
+   "url": "https://open.app.jobrapido.com/us/640016528372137984/?w=rbt&l=miami,%20fl&oc=sponsored&k=web.1.1.5&uuid=usF001a2ad4ea95c3125&page_item_id=1141034887",
    "match": {
     "pct": null,
     "covered": [],
@@ -2252,7 +2163,7 @@
    "scheduleHints": [],
    "posted": "2026-12-11T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/5857726692872683520/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.1&uuid=usF001a2ac3680b37e9a&page_item_id=-506781016",
+   "url": "https://open.app.jobrapido.com/us/5857726692872683520/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.1&uuid=usF001a2ad4ebe00d7f6&page_item_id=2033779534",
    "match": {
     "pct": null,
     "covered": [],
@@ -2288,7 +2199,7 @@
    "scheduleHints": [],
    "posted": "2026-12-11T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/4869696748060147712/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.3&uuid=usF001a2ac3680b37e9a&page_item_id=61065858",
+   "url": "https://open.app.jobrapido.com/us/4869696748060147712/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.3&uuid=usF001a2ad4ebe00d7f6&page_item_id=-1610524047",
    "match": {
     "pct": null,
     "covered": [],
@@ -2322,7 +2233,7 @@
    "scheduleHints": [],
    "posted": "2026-12-21T05:00:00.000Z",
    "snippet": "",
-   "url": "https://open.app.jobrapido.com/us/4891244427185487872/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.7&uuid=usF001a2ac3680b37e9a&page_item_id=1914899098",
+   "url": "https://open.app.jobrapido.com/us/4891244427185487872/?w=behavior%20technician&l=miami,%20fl&oc=sponsored&k=web.1.1.7&uuid=usF001a2ad4ebe00d7f6&page_item_id=1212204562",
    "match": {
     "pct": null,
     "covered": [],
@@ -2333,44 +2244,49 @@
    "firstSeen": "2026-12-22T13:31:30.656Z"
   },
   {
-   "id": "ta-640516626863950598",
-   "source": "Talent.com",
-   "sourceKey": "talent",
+   "id": "sh-RTXOAjQg8N72cs7o_6GRpi5Tqpsfeze47o-CdeRcPeQsIyyKJzxUSA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
    "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "Abacus Therapies",
-   "location": "Miami, FL, US",
+   "title": "Behavioral Therapist",
+   "company": "Physical 4 U Inc",
+   "location": "Miami, FL",
    "area": "miami-dade",
-   "fromMiami": 0,
-   "fromDavie": 21,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
+   "fromMiami": 1,
+   "fromDavie": 20,
+   "payText": "$25 - $30 an hour",
+   "payMin": 25,
+   "payMax": 30,
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
-    "part-time",
     "full-time"
    ],
-   "setting": [],
+   "setting": [
+    "clinic"
+   ],
    "bilingual": false,
-   "afternoon": 1,
+   "afternoon": 0,
    "shift": null,
    "scheduleHints": [],
-   "posted": null,
-   "snippet": "Are you passionate about working with children on the autism spectrum? Abacus Therapies in Miami, FL, is seeking dedicated part-time and full-time RBTs to join our growing team. Abacus Therapies pr... Show more",
-   "url": "https://www.talent.com/view?id=640516626863950598",
+   "posted": "2026-03-25T05:43:29.678Z",
+   "snippet": "Benefits/Perks \n • Careers Advancement Opportunities\n• Flexible Scheduling\n• Competitive Compensation\n Job Summary \n We are seeking a Behavioral Therapist to join our team! In this role, you will conduct assessments, facilitate group and individual therapies, and create individualized treatment plans. If you are a licensed clinical social worker (LCSW) who wants to make a difference in your community and your clients' lives, we want to hear from you!\n Responsibilities \n • Perform intakes and assessments\n• Create individualized treatment plans for each client\n• Use evidence-based treatment meth",
+   "url": "https://www.simplyhired.com/job/RTXOAjQg8N72cs7o_6GRpi5Tqpsfeze47o-CdeRcPeQsIyyKJzxUSA",
    "match": {
-    "pct": 100,
+    "pct": 80,
     "covered": [
-     "Autism / ASD experience"
+     "Behavior intervention plans",
+     "Session notes / documentation",
+     "Bachelor's degree",
+     "Microsoft Office / technology"
     ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
+    "missing": [
+     "CPR / First Aid"
+    ],
+    "variant": "clinic",
+    "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-18T12:17:09.178Z",
-   "stale": true
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "az-6018067237",
@@ -2404,7 +2320,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "sh-9d-gjLT_fptBUlRfph47YeJhRQnLXRXu06EnV8C48GRpOe8SFB4m6g",
@@ -2965,6 +2882,49 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-23T10:00:16.200Z"
+  },
+  {
+   "id": "sh-3JUlfDZ9ghSnANr5QxUJ-NV55yBq98eBkZcz3E3OPAI1xv_wNPFoBA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "RBT/BT",
+   "company": "Little Rays ABA",
+   "location": "Key Biscayne, FL",
+   "area": "miami-dade",
+   "fromMiami": 5,
+   "fromDavie": 26,
+   "payText": "$20 - $25 an hour",
+   "payMin": 20,
+   "payMax": 25,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-02-27T21:16:12.156Z",
+   "snippet": "Join the Little Rays ABA Team! \nPosition: Registered Behavior Technicians (RBT) / Behavior Technicians (BT)\n Location: Key Biscayne, Florida \n Pay: Competitive ($20 To $25 Hourly)\nLittle Rays ABA is hiring RBTs and Behavior Technicians to staff cases across Florida! Be part of a growing team thats dedicated to transforming lives through high-quality ABA services for children with autism.\nWhat We Offer: \n • \nCompetitive Pay We recognize and reward your dedication.\n• \nFlexible Locations Work in various locations across Florida, close to home.\n• \nProfessional Growth Gain hands-on experience in th",
+   "url": "https://www.simplyhired.com/job/3JUlfDZ9ghSnANr5QxUJ-NV55yBq98eBkZcz3E3OPAI1xv_wNPFoBA",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "pbs-1118683",
@@ -3974,47 +3934,6 @@
    "alsoOn": []
   },
   {
-   "id": "sh--j0jyY5I82V8U2I3_WOtGUxit9aUzwxgRs3Jj_uW_fvT5MG14XnCkA",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Behavioral Health Technician/Specialist FT (Days) - Job ID: 210485",
-   "company": "North Shore Medical Center",
-   "location": "Miami, FL",
-   "area": "miami-dade",
-   "fromMiami": 7,
-   "fromDavie": 14,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-09-10T18:43:30.660Z",
-   "snippet": "Monitors safety of patients and the environment of care Fosters a safe and nurturing environment that encourages and reinforces constructive interactions amongst patients Educates patients on interpersonal and self-care skills. Assists patients with activities of daily living Conducts age appropriate psycho-educational groups Facilitates the implementation of nursing care plans promoting emotional well-being as delegated Recognizes critical and obvious changes in patient conditions and reacts promptly. Communicates patient care observations and safety concerns to members of the multidisciplina",
-   "url": "https://www.simplyhired.com/job/-j0jyY5I82V8U2I3_WOtGUxit9aUzwxgRs3Jj_uW_fvT5MG14XnCkA",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Reinforcement / prompting"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T19:14:26.433Z",
-   "alsoOn": [
-    "Jobrapido"
-   ]
-  },
-  {
    "id": "sh-0fW6c4ul7WpkJcMWvbJyiVFs2gKtliBmOoY0qDmrH7MOApAjcJrV3Q",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -4056,6 +3975,47 @@
    ]
   },
   {
+   "id": "sh--j0jyY5I82V8U2I3_WOtGUxit9aUzwxgRs3Jj_uW_fvT5MG14XnCkA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Behavioral Health Technician/Specialist FT (Days) - Job ID: 210485",
+   "company": "North Shore Medical Center",
+   "location": "Miami, FL",
+   "area": "miami-dade",
+   "fromMiami": 7,
+   "fromDavie": 14,
+   "payText": "",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-09-10T18:43:30.660Z",
+   "snippet": "Monitors safety of patients and the environment of care Fosters a safe and nurturing environment that encourages and reinforces constructive interactions amongst patients Educates patients on interpersonal and self-care skills. Assists patients with activities of daily living Conducts age appropriate psycho-educational groups Facilitates the implementation of nursing care plans promoting emotional well-being as delegated Recognizes critical and obvious changes in patient conditions and reacts promptly. Communicates patient care observations and safety concerns to members of the multidisciplina",
+   "url": "https://www.simplyhired.com/job/-j0jyY5I82V8U2I3_WOtGUxit9aUzwxgRs3Jj_uW_fvT5MG14XnCkA",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "Reinforcement / prompting"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-16T19:14:26.433Z",
+   "alsoOn": [
+    "Jobrapido"
+   ]
+  },
+  {
    "id": "az-5997805880",
    "source": "Adzuna",
    "sourceKey": "adzuna",
@@ -4091,7 +4051,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-21T11:52:59.849Z"
+   "firstSeen": "2026-12-21T11:52:59.849Z",
+   "stale": true
   },
   {
    "id": "az-5997868081",
@@ -4133,7 +4094,8 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "az-5999832538",
@@ -4169,7 +4131,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "az-6017865404",
@@ -4208,7 +4171,8 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "jsr-UmdjM09xQlFlc0NHVldXdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVmt4YTFCTWJIRm1kREJFTnpKeVlqRmpVakU0VTFwRE9YZG1kRFZPV2tsbE1sOUNkbGRGY3pRMWJXOUJjV1ppY0hsMFNFVXRVMjR4WTFsRmN6QkJVVmRNUzBSNGJYZHdjekJHYVZWbFFqWTJSV3hxUjBOT2NESkNaRTVaWldSWWMyWnRSV0pqVjNCbldVWjVVblU1ZW1kME1sRllWVXAzVGxkQmJscEVSbVptYm1KdWJVY1NGMTlSYjJsaE9XVnNRMk54U1hoak9GQnhkR1ZaTWtGUkdpSkJTRTR3UlRkSU5GZHNaRlZWTFY4dFFsaHNWMFJSWHpVd2RtUktkbmh2TVUxQjo0OGY5NGVlOA",
@@ -4315,6 +4279,100 @@
    "firstSeen": "2026-12-22T03:19:42.378Z"
   },
   {
+   "id": "sh-oxokeVvB-DDRB7QQ6wOcZZ5rwJkpOu8YgFkjKk8T2g4Gtzb98UYlvQ",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Behavior Technician",
+   "company": "Kyo Autism Therapy",
+   "location": "Hialeah, FL",
+   "area": "miami-dade",
+   "fromMiami": 9,
+   "fromDavie": 14,
+   "payText": "$22.00 - $25.50 an hour",
+   "payMin": 22,
+   "payMax": 25.5,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [],
+   "setting": [
+    "clinic",
+    "school"
+   ],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "• availability: weekday afternoon availability required (3-7pm)",
+    "3-7pm"
+   ],
+   "posted": "2026-10-06T14:25:42.608Z",
+   "snippet": "Kyo is a leading provider of Applied Behavior Analysis (ABA) therapy, dedicated to empowering children with autism and their families to achieve meaningful outcomes. Since 2005, we have partnered with thousands of families across 11 states, delivering effective, convenient, and child-centric ABA therapy designed around each child's unique strengths, needs and goals. At Kyo, our mission is rooted in a commitment to making every moment count for the children and families we support.\nPay Rate: $22.00 - $25.50 per hour \nAS A BEHAVIOR THERAPIST YOU WILL: \n• Use play-based ABA therapy to help childr",
+   "url": "https://www.simplyhired.com/job/oxokeVvB-DDRB7QQ6wOcZZ5rwJkpOu8YgFkjKk8T2g4Gtzb98UYlvQ",
+   "match": {
+    "pct": 89,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children",
+     "Developmental disabilities",
+     "Microsoft Office / technology"
+    ],
+    "missing": [
+     "Level 2 background screening"
+    ],
+    "variant": "school",
+    "variantLabel": "School-based"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
+   "id": "sh-TDGcmq1_GeFY1l8KCukMlzpV3qhgs37151D2vMAlR-6nDrdrvCWNXw",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "RBT/BT",
+   "company": "Little Rays ABA",
+   "location": "Hialeah, FL",
+   "area": "miami-dade",
+   "fromMiami": 9,
+   "fromDavie": 14,
+   "payText": "$20 - $25 an hour",
+   "payMin": 20,
+   "payMax": 25,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-11-19T06:30:36.971Z",
+   "snippet": "Join the Little Rays ABA Team! \nPosition: Registered Behavior Technicians (RBT) / Behavior Technicians (BT)\n Location: Hialeah, Florida \n Pay: Competitive ($20 To $25 Hourly)\nLittle Rays ABA is hiring RBTs and Behavior Technicians to staff cases across Florida! Be part of a growing team thats dedicated to transforming lives through high-quality ABA services for children with autism.\nWhat We Offer: \n • \nCompetitive Pay We recognize and reward your dedication.\n• \nFlexible Locations Work in various locations across Florida, close to home.\n• \nProfessional Growth Gain hands-on experience in the fie",
+   "url": "https://www.simplyhired.com/job/TDGcmq1_GeFY1l8KCukMlzpV3qhgs37151D2vMAlR-6nDrdrvCWNXw",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-24T21:42:33.159Z"
+  },
+  {
    "id": "sh-hiOFJDOXTUdCxr7xbp4-3ZUI-vvToP21S9ncwxmfLOWPrXkqwhUpBw",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -4362,49 +4420,6 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-07T19:57:27.127Z"
-  },
-  {
-   "id": "sh-TDGcmq1_GeFY1l8KCukMlzpV3qhgs37151D2vMAlR-6nDrdrvCWNXw",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "RBT/BT",
-   "company": "Little Rays ABA",
-   "location": "Hialeah, FL",
-   "area": "miami-dade",
-   "fromMiami": 9,
-   "fromDavie": 14,
-   "payText": "$20 - $25 an hour",
-   "payMin": 20,
-   "payMax": 25,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-11-19T06:30:36.971Z",
-   "snippet": "Join the Little Rays ABA Team! \nPosition: Registered Behavior Technicians (RBT) / Behavior Technicians (BT)\n Location: Hialeah, Florida \n Pay: Competitive ($20 To $25 Hourly)\nLittle Rays ABA is hiring RBTs and Behavior Technicians to staff cases across Florida! Be part of a growing team thats dedicated to transforming lives through high-quality ABA services for children with autism.\nWhat We Offer: \n • \nCompetitive Pay We recognize and reward your dedication.\n• \nFlexible Locations Work in various locations across Florida, close to home.\n• \nProfessional Growth Gain hands-on experience in the fie",
-   "url": "https://www.simplyhired.com/job/TDGcmq1_GeFY1l8KCukMlzpV3qhgs37151D2vMAlR-6nDrdrvCWNXw",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-24T21:42:33.159Z"
   },
   {
    "id": "pbs-1033723",
@@ -4555,46 +4570,6 @@
    "firstSeen": "2026-12-23T10:00:16.200Z"
   },
   {
-   "id": "ta-630783136009357650",
-   "source": "Talent.com",
-   "sourceKey": "talent",
-   "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "Abacus Therapies",
-   "location": "North Miami, FL, US",
-   "area": "miami-dade",
-   "fromMiami": 9,
-   "fromDavie": 12,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": null,
-   "snippet": "Are you passionate about working with children on the autism spectrum? Abacus Therapies in North Miami, FL, is seeking dedicated part-time and full-time RBTs to join our growing team. Abacus Therap... Show more",
-   "url": "https://www.talent.com/view?id=630783136009357650",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-18T12:17:09.178Z",
-   "stale": true
-  },
-  {
    "id": "jsr-a2NwVGN0QXlJS0VfdXBMa0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVVJZY1dnMmIwWkxha1ZNYlZBNVJua3lSa2RDVDBWc2NXcEVMVFpIYW1oU2FXMWljVll3WldsU01rVkRkRVJmZFdwQ1NHTnNSVlphVmtZMlZucHZVMloyWVhBemIzWjVObVJTVlVKdlh6RkxVbU5vYWxSM0xXSm1NV1o1VW5sUWFYWXdXVEZWWWxadlIxOXFjM2s1U0hsNWRtMUNMVGRtUlVWSVdXUmtYekV6UzNSbGNUTVNGekJ4YTJWaE5HbGhTSEpoVEhkaWExQXROV0ZCTkZGTkdpSkJTRTR3UlRkSVdrbDJXVEZNWjJ4SmEzaFdZelkyVjBaUVZrZG1jMDVGWDBkQjpmNzExNzM0Ng",
    "source": "Google Jobs · Indeed",
    "sourceKey": "jsearch",
@@ -4634,6 +4609,51 @@
    },
    "firstSeen": "2026-12-13T14:20:48.381Z",
    "alsoOn": []
+  },
+  {
+   "id": "sh-LceMg45TtL2eyqfYQihfZiKHdhaYUgChNxVTFm_Sc6jNzC13LsAGuA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Temporary Behavioral Health Technician",
+   "company": "VILLAGE SOUTH INC",
+   "location": "Doral, FL",
+   "area": "miami-dade",
+   "fromMiami": 10,
+   "fromDavie": 17,
+   "payText": "$19.81 an hour",
+   "payMin": 19.81,
+   "payMax": 19.81,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [],
+   "setting": [
+    "clinic",
+    "telehealth"
+   ],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-22T01:12:14.541Z",
+   "snippet": "Position Summary: \nPerson in this position is responsible for working with patients struggling with one or more multiple behavioral health problems and provide triage, crisis counseling, implement treatment plans, monitor their progress, and ensure that the care environment is safe and supportive. Behavioral Health Technician operates as a backup to the Licensed Mental Health Clinician that goes out to an in-person MRT crisis call. Job Functions include those listed below.\n Essential Job Functions: \n • \nWorks with individuals, families, and groups to provide outreach, emotional support, indivi",
+   "url": "https://www.simplyhired.com/job/LceMg45TtL2eyqfYQihfZiKHdhaYUgChNxVTFm_Sc6jNzC13LsAGuA",
+   "match": {
+    "pct": 83,
+    "covered": [
+     "Driver's license / transportation",
+     "Behavior intervention plans",
+     "Crisis / safety / de-escalation",
+     "Bachelor's degree",
+     "Microsoft Office / technology"
+    ],
+    "missing": [
+     "CPR / First Aid"
+    ],
+    "variant": "clinic",
+    "variantLabel": "Clinic"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "sh-T5ua19VmZrmvAocnJ8d90iloTezfxVzGt5UxyfHxE2vgEO3v3pPJ6A",
@@ -4851,7 +4871,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "jsr-R2l2eGlLTm83dVMxYWZyOUFBQUFBQT09OkVzc0JDb3dCUVVSRVlsZGxXVk5DYjJGT2IydEVOVFJ4WnpSd2VHaG5RblZTWlVSRVNEUlJNaTB4Y1VsSVZEa3pVWGw0WWtKUlFXdFdZV1J2WDJaU1VrMVJUVTR5UTFjMmQwTkZNSFJCWVRkcE1FczBRV001YkZkMlZGVkRiRGxsU205RlgybERXbGRYTm1sb1QwNHlSSFE0YTB0UGJHOTRlRk55TUdGRlZ6bHNjMGxzY25aU1RIWTFOMVp5ZEU4eVVERVNGa2hIYTJOaExWOTNSbUpRVUd0UVNWQnpVSFpxWTFFYUlrRklUakJGTjBaUFVEQkZWR1pPWWpSNVZVVTFTWGQzUkdaVlZqaFRVa1EwVDJjOjNlMGY3ZmUz",
@@ -5265,10 +5286,7 @@
     "variant": "school",
     "variantLabel": "School-based"
    },
-   "firstSeen": "2026-12-24T16:36:16.401Z",
-   "alsoOn": [
-    "Adzuna"
-   ]
+   "firstSeen": "2026-12-24T16:36:16.401Z"
   },
   {
    "id": "sh-grypsHxWDjPRit8DgZPJv62S49XU32nMolEV_lHPvCUxEs_gXFE1rw",
@@ -5699,56 +5717,6 @@
    "firstSeen": "2026-12-24T21:42:33.159Z"
   },
   {
-   "id": "az-6019666884",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician",
-   "company": "Circles ABA",
-   "location": "Aventura, Miami-Dade County",
-   "area": "miami-dade",
-   "fromMiami": 14,
-   "fromDavie": 9,
-   "payText": "$30 an hour",
-   "payMin": 30,
-   "payMax": 30,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "work flexible afternoon, evening, and weekend hours (our clients are school-aged)"
-   ],
-   "posted": "2026-12-24T03:47:35.000Z",
-   "snippet": "Who You Are You’re more than an RBT. You’re someone who: Leads with integrity — you do the right thing even when no one’s watching. Values people — kids, families, and teammates alike. Communicates clearly — you're respectful, reliable, and collaborative. Owns your impact — you show up on time, bring your best, and follow through. Wants to grow — professionally and personally, with support and guidance. If you're just looking for a job, we may not be the right fit. But if you're looking to join…",
-   "url": "https://www.adzuna.com/details/6019666884?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 89,
-    "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Skill acquisition",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children",
-     "Microsoft Office / technology"
-    ],
-    "missing": [
-     "Level 2 background screening"
-    ],
-    "variant": "school",
-    "variantLabel": "School-based"
-   },
-   "firstSeen": "2026-12-24T11:30:14.514Z",
-   "alsoOn": [
-    "SimplyHired / Indeed"
-   ]
-  },
-  {
    "id": "sh-kAtxnRz3x9Dg0jqLbAUanZJj6U3GbjhV7qw2OdKidFyHmpZK2I8DGg",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -5797,6 +5765,110 @@
    "firstSeen": "2026-12-07T14:50:10.951Z"
   },
   {
+   "id": "sh-ZZhdRTjfxScJkvZ65ToSWJaS3zrNgtu-XV8EmSNidCA2bNAz-kIxvg",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered Behavior Technician",
+   "company": "Circles ABA",
+   "location": "Aventura, FL",
+   "area": "miami-dade",
+   "fromMiami": 14,
+   "fromDavie": 9,
+   "payText": "$30 an hour",
+   "payMin": 30,
+   "payMax": 30,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time"
+   ],
+   "setting": [
+    "in-home",
+    "clinic",
+    "school"
+   ],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "work flexible afternoon, evening, and weekend hours (our clients are school-aged)"
+   ],
+   "posted": "2026-12-03T19:18:35.556Z",
+   "snippet": "About Us \nAt Circles ABA, we believe in doing what's right - not what's easy. We serve children ages 6 and older who have often been overlooked by traditional early-intervention models. We show up with integrity, compassion, and a commitment to excellence - every single time.\nFounded by one of the most experienced leaders in ABA therapy, Circles was built to fill the gaps in access to care for school-aged kids with autism. We provide in-home and in-school therapy only, allowing our team to focus on meaningful progress in the environments that matter most.\nWho You Are \nYou're more than an RBT. ",
+   "url": "https://www.simplyhired.com/job/ZZhdRTjfxScJkvZ65ToSWJaS3zrNgtu-XV8EmSNidCA2bNAz-kIxvg",
+   "match": {
+    "pct": 89,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Skill acquisition",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children",
+     "Microsoft Office / technology"
+    ],
+    "missing": [
+     "Level 2 background screening"
+    ],
+    "variant": "school",
+    "variantLabel": "School-based"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
+   "id": "az-6019666884",
+   "source": "Adzuna",
+   "sourceKey": "adzuna",
+   "direct": false,
+   "title": "Registered Behavior Technician",
+   "company": "Circles ABA",
+   "location": "Aventura, Miami-Dade County",
+   "area": "miami-dade",
+   "fromMiami": 14,
+   "fromDavie": 9,
+   "payText": "$30 an hour",
+   "payMin": 30,
+   "payMax": 30,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "work flexible afternoon, evening, and weekend hours (our clients are school-aged)"
+   ],
+   "posted": "2026-12-24T03:47:35.000Z",
+   "snippet": "Who You Are You’re more than an RBT. You’re someone who: Leads with integrity — you do the right thing even when no one’s watching. Values people — kids, families, and teammates alike. Communicates clearly — you're respectful, reliable, and collaborative. Owns your impact — you show up on time, bring your best, and follow through. Wants to grow — professionally and personally, with support and guidance. If you're just looking for a job, we may not be the right fit. But if you're looking to join…",
+   "url": "https://www.adzuna.com/details/6019666884?utm_medium=api&utm_source=91329da2",
+   "match": {
+    "pct": 89,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Skill acquisition",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children",
+     "Microsoft Office / technology"
+    ],
+    "missing": [
+     "Level 2 background screening"
+    ],
+    "variant": "school",
+    "variantLabel": "School-based"
+   },
+   "firstSeen": "2026-12-24T11:30:14.514Z",
+   "alsoOn": [
+    "SimplyHired / Indeed"
+   ],
+   "stale": true
+  },
+  {
    "id": "sh-XCheI1YVLsZ-oAEvsilhdYuqGtAv-IRHUUGjO5OORITpRONwppBF8g",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -5843,49 +5915,6 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-16T19:14:26.433Z"
-  },
-  {
-   "id": "sh-ZlHGgpDJrOnj4aQrhbrosiSWvYWP_RcGTuBfRV8zATAIvAflauNuwQ",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "RBT/BT",
-   "company": "Little Rays ABA",
-   "location": "Aventura, FL",
-   "area": "miami-dade",
-   "fromMiami": 14,
-   "fromDavie": 9,
-   "payText": "$20 - $25 an hour",
-   "payMin": 20,
-   "payMax": 25,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-02-27T21:16:11.759Z",
-   "snippet": "Join the Little Rays ABA Team! \nPosition: Registered Behavior Technicians (RBT) / Behavior Technicians (BT)\n Location: Aventura, Florida\n Pay: Competitive ($20 To $25 Hourly)\nLittle Rays ABA is hiring RBTs and Behavior Technicians to staff cases across Florida! Be part of a growing team thats dedicated to transforming lives through high-quality ABA services for children with autism.\nWhat We Offer: \n • \nCompetitive Pay We recognize and reward your dedication.\n• \nFlexible Locations Work in various locations across Florida, close to home.\n• \nProfessional Growth Gain hands-on experience in the fie",
-   "url": "https://www.simplyhired.com/job/ZlHGgpDJrOnj4aQrhbrosiSWvYWP_RcGTuBfRV8zATAIvAflauNuwQ",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
   },
   {
    "id": "sh-OT1JDeuzGQptkesaPrNmHdYZoOpO7ILbyDMaUBl7DRruPtMGcpYsnA",
@@ -6139,7 +6168,10 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T10:00:16.200Z"
+   "firstSeen": "2026-12-23T10:00:16.200Z",
+   "alsoOn": [
+    "SimplyHired / Indeed"
+   ]
   },
   {
    "id": "sh-Ty8oZKCejUXrPhmwEzBvXNScv9KTZtSg2yNxvLqMT0cf0h-KIHVi1w",
@@ -6166,7 +6198,7 @@
    "shift": null,
    "scheduleHints": [],
    "posted": "2026-02-27T21:16:37.609Z",
-   "snippet": "Help clients develop essential communication, social, and daily living skills. Professional Growth Gain hands-on experience in the field of Applied Behavior…",
+   "snippet": "Help clients develop essential communication, social, and daily living skills. High school diploma or equivalent; higher education in a related field is a plus.",
    "url": "https://www.simplyhired.com/job/Ty8oZKCejUXrPhmwEzBvXNScv9KTZtSg2yNxvLqMT0cf0h-KIHVi1w",
    "match": {
     "pct": null,
@@ -6370,50 +6402,6 @@
    "firstSeen": "2026-12-07T19:57:27.127Z"
   },
   {
-   "id": "az-5989474797",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Pembroke Pines, Broward County",
-   "area": "broward",
-   "fromMiami": 16,
-   "fromDavie": 5,
-   "payText": "$22 - $27 an hour",
-   "payMin": 22,
-   "payMax": 27,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T07:20:07.000Z",
-   "snippet": "New Patterns ABA FL - New Patterns ABA is looking for caring, dedicated, and dependable Registered Behavior Technicians (RBTs) and Behavior Technicians to join our growing team! This is a wonderful opportunity to make a meaningful difference in the lives of children and families while gaining hands-on experience in the field of Applied Behavior Analysis (ABA). Position Overview: As part of our team, you will work under the guidance and supervision of a Board Certified Behavior Analyst (BCBA) to…",
-   "url": "https://www.adzuna.com/details/5989474797?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "RBT certification",
-     "Data collection",
-     "Behavior intervention plans",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Developmental disabilities"
-    ],
-    "missing": [],
-    "variant": "inhome",
-    "variantLabel": "In-home"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z",
-   "alsoOn": [
-    "SimplyHired / Indeed"
-   ]
-  },
-  {
    "id": "sh-GQfNPXF2C1URHUBtP9QJxonyqzrYe_5b7pUjfwO5PmxIK2u5Juj-DQ",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -6461,17 +6449,17 @@
    "firstSeen": "2026-12-23T20:12:54.654Z"
   },
   {
-   "id": "az-5986934836",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
+   "id": "sh-u1ovFGSdsJLxqUf2JrmEyjENFuoIBCkEULWWXSYcu_X3Y3dzFuGZsA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
    "direct": false,
    "title": "Behavior Technician - BT - Full-Time",
    "company": "ICBD",
-   "location": "Miramar, Broward County",
+   "location": "Miramar, FL",
    "area": "broward",
    "fromMiami": 16,
    "fromDavie": 5,
-   "payText": "$40248 - $47008 a year",
+   "payText": "$40,248 - $47,008 a year",
    "payMin": 19.35,
    "payMax": 22.6,
    "hoursMin": null,
@@ -6479,7 +6467,9 @@
    "jobTypes": [
     "full-time"
    ],
-   "setting": [],
+   "setting": [
+    "clinic"
+   ],
    "bilingual": false,
    "afternoon": 2,
    "shift": "both",
@@ -6488,9 +6478,9 @@
     "10 AM - 8:00 PM",
     "9:00 AM - 5:00 PM"
    ],
-   "posted": "2026-12-02T19:40:49.000Z",
-   "snippet": "Behavior Technician - BT - Full-Time ABA Centers of Florida Homestead, FL *Required availability: Monday - Friday, 10 AM - 8:00 PM; potential Saturdays, 9:00 AM - 5:00 PM Starting rate of $19.35/hour for BTs Starting rate of $21.40/hour for RBTs Final compensation will be determined by a candidate’s experience, training, and educational credentials* Growth Opportunity in Healthcare—Will Train! Do you love working with kids? Looking for a new career in healthcare with a stable, growing company t…",
-   "url": "https://www.adzuna.com/details/5986934836?utm_medium=api&utm_source=91329da2",
+   "posted": "2026-09-25T14:49:13.791Z",
+   "snippet": "Behavior Technician - BT - Full-Time \nABA Centers of Florida \nHomestead, FL \n • Required availability: Monday - Friday, 10 AM - 8:00 PM; potential Saturdays, 9:00 AM - 5:00 PM\nStarting rate of $19.35/hour for BTs \nStarting rate of $21.40/hour for RBTs \nFinal compensation will be determined by a candidate's experience, training, and educational credentials* \nGrowth Opportunity in Healthcare-Will Train! \nDo you love working with kids? Looking for a new career in healthcare with a stable, growing company that supports and values its team members? Come be a Registered Behavior Technician (RBT) wit",
+   "url": "https://www.simplyhired.com/job/u1ovFGSdsJLxqUf2JrmEyjENFuoIBCkEULWWXSYcu_X3Y3dzFuGZsA",
    "match": {
     "pct": 67,
     "covered": [
@@ -6509,10 +6499,57 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-16T14:07:28.173Z",
-   "alsoOn": [
-    "SimplyHired / Indeed"
-   ]
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
+   "id": "sh-14W0URslVcq0MGW1aIHj1mRJIxipyDcjjdBvgR2HN1mx82I5OrIVqw",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered Behavior Technician (RBT)",
+   "company": "Regis HR Group",
+   "location": "Miramar, FL",
+   "area": "broward",
+   "fromMiami": 16,
+   "fromDavie": 5,
+   "payText": "",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time",
+    "contract"
+   ],
+   "setting": [
+    "in-home",
+    "clinic"
+   ],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-22T05:21:10.865Z",
+   "snippet": "Position Summary \nWe are seeking a compassionate, dedicated, and motivated Registered Behavior Technician (RBT) to join our growing team. The ideal candidate will have experience working with children and individuals diagnosed with Autism Spectrum Disorder (ASD) and other developmental disabilities.\nThe RBT will provide direct, one-on-one Applied Behavior Analysis (ABA) therapy under the supervision of a Board-Certified Behavior Analyst (BCBA). This position requires strong communication skills, patience, professionalism, and a genuine passion for helping individuals achieve their developmenta",
+   "url": "https://www.simplyhired.com/job/14W0URslVcq0MGW1aIHj1mRJIxipyDcjjdBvgR2HN1mx82I5OrIVqw",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Behavior intervention plans",
+     "HIPAA",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Session notes / documentation",
+     "Reinforcement / prompting",
+     "Experience with children",
+     "Developmental disabilities"
+    ],
+    "missing": [],
+    "variant": "inhome",
+    "variantLabel": "In-home"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "az-6016583819",
@@ -6559,47 +6596,8 @@
    "firstSeen": "2026-12-22T23:45:00.906Z",
    "alsoOn": [
     "SimplyHired / Indeed"
-   ]
-  },
-  {
-   "id": "az-5990255354",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Lead Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Hallandale, Broward County",
-   "area": "broward",
-   "fromMiami": 16,
-   "fromDavie": 7,
-   "payText": "$49920 - $56160 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
    ],
-   "setting": [],
-   "bilingual": true,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Full-time, Monday to Friday; occasional Saturdays D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Hallandale Beach, FL is looking to hire a full-time bilingual Lead Registered Behavior Technician (RBT). Do you speak Spanish or Haitian Creole? Can you mentor RBTs and coach families in their own language? Do you want your experience and your languag…",
-   "url": "https://www.adzuna.com/details/5990255354?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Bilingual Spanish",
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "stale": true
   },
   {
    "id": "az-6019248107",
@@ -6638,7 +6636,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "sh-1QaEbiNqSlNqg3v6gDCMveD7AtQ_zr9-Z1zXBlNKM9KtcSDIvlNSdg",
@@ -6764,6 +6763,54 @@
    "firstSeen": "2026-12-24T21:42:33.159Z"
   },
   {
+   "id": "sh-Ei4N33WUG5Wb_Cx4yIGdgWmHcn6qYCUfKu6RNrKfSDvMuT15YllbLg",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered Behavior Technician",
+   "company": "New Patterns ABA FL",
+   "location": "Hollywood, FL",
+   "area": "broward",
+   "fromMiami": 17,
+   "fromDavie": 6,
+   "payText": "$22 - $28 an hour",
+   "payMin": 22,
+   "payMax": 28,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time",
+    "PRN"
+   ],
+   "setting": [
+    "in-home"
+   ],
+   "bilingual": false,
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-21T21:27:33.017Z",
+   "snippet": "Registered Behavior Technician (RBT) or Behavior Technician (Part-Time):\nDescription: \nWhat to expect : \n• We are seeking dedicated and compassionate Registered Behavior Technicians (RBTs) and Behavior Technicians to join our team. As an RBT, you will work under the supervision of a Board Certified Behavior Analyst (BCBA) to implement individualized treatment plans for clients.\n Key Responsibilities \n• Provide 1:1 therapy to clients in-home and community based settings\n• Implement individualized ABA treatment plans designed by a BCBA.\n• Collect and record data on client progress and behaviors.",
+   "url": "https://www.simplyhired.com/job/Ei4N33WUG5Wb_Cx4yIGdgWmHcn6qYCUfKu6RNrKfSDvMuT15YllbLg",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Behavior intervention plans",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Developmental disabilities",
+     "Microsoft Office / technology"
+    ],
+    "missing": [],
+    "variant": "inhome",
+    "variantLabel": "In-home"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
    "id": "li-4500037923",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -6821,6 +6868,51 @@
     "variantLabel": "In-home"
    },
    "firstSeen": "2026-12-08T21:35:37.806Z"
+  },
+  {
+   "id": "sh-sKZ7NCINzCxmjhsgSG0zytTe4hTM1EEDrp4ewLHxsTAdauSXOJ4QVw",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered behavior technician",
+   "company": "New Patterns ABA FL",
+   "location": "Pembroke Pines, FL",
+   "area": "broward",
+   "fromMiami": 17,
+   "fromDavie": 4,
+   "payText": "$22 - $27 an hour",
+   "payMin": 22,
+   "payMax": 27,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "PRN"
+   ],
+   "setting": [
+    "in-home"
+   ],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-03T17:52:48.403Z",
+   "snippet": "New Patterns ABA is looking for caring, dedicated, and dependable Registered Behavior Technicians (RBTs) and Behavior Technicians to join our growing team! This is a wonderful opportunity to make a meaningful difference in the lives of children and families while gaining hands-on experience in the field of Applied Behavior Analysis (ABA). \nPosition Overview: \nAs part of our team, you will work under the guidance and supervision of a Board Certified Behavior Analyst (BCBA) to implement individualized treatment plans and help clients build essential life skills in home, school, and community set",
+   "url": "https://www.simplyhired.com/job/sKZ7NCINzCxmjhsgSG0zytTe4hTM1EEDrp4ewLHxsTAdauSXOJ4QVw",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Data collection",
+     "Behavior intervention plans",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Developmental disabilities"
+    ],
+    "missing": [],
+    "variant": "inhome",
+    "variantLabel": "In-home"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "adp-9202631561179_4",
@@ -7209,6 +7301,53 @@
    "firstSeen": "2026-12-24T06:24:39.417Z"
   },
   {
+   "id": "sh-SKSWmSgQwK9_kCkF2xTVnowsxp5p0ENfA4zqSFBHp_-EK7dvT_3YBA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Certified Behavioral Health Technician - Residential Treatment Center",
+   "company": "J&C Treatment Center",
+   "location": "Pembroke Pines, FL",
+   "area": "broward",
+   "fromMiami": 17,
+   "fromDavie": 5,
+   "payText": "$17 - $22 an hour",
+   "payMin": 17,
+   "payMax": 22,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time",
+    "full-time"
+   ],
+   "setting": [
+    "clinic"
+   ],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "part-time, overnight shift, full-time, evening shift, day shift"
+   ],
+   "posted": "2026-10-05T16:33:41.542Z",
+   "snippet": "Certified Behavioral Health Technician (CBHT) Residential Treatment Center \n Location: Pembroke Pines, FL\n Pay: $17-22 per hour\n Schedule: Full-time and Part-time available; &middot;Day/evening/overnight shifts\n About the role \n J&C Treatment Center is a newly opened residential substance-use treatment center in Pembroke Pines, FL. We're seeking a compassionate, dependable Certified Behavioral Health Technician to support clients during treatment and recovery. You'll work as part of a care team, supporting counselors and clinical staff while helping maintain a safe, respectful, structured envi",
+   "url": "https://www.simplyhired.com/job/SKSWmSgQwK9_kCkF2xTVnowsxp5p0ENfA4zqSFBHp_-EK7dvT_3YBA",
+   "match": {
+    "pct": 50,
+    "covered": [
+     "Session notes / documentation",
+     "Crisis / safety / de-escalation"
+    ],
+    "missing": [
+     "Level 2 background screening",
+     "CPR / First Aid"
+    ],
+    "variant": "clinic",
+    "variantLabel": "Clinic"
+   },
+   "firstSeen": "2026-12-24T21:42:33.159Z"
+  },
+  {
    "id": "li-4497828820",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -7311,47 +7450,6 @@
    "firstSeen": "2026-12-11T21:20:09.347Z"
   },
   {
-   "id": "sh-TjHDrFwwKeZAgu6PhRHHLX7pz40lt5dEvsgeNfToqTH_ffB08sboDQ",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Behavioral Health Technician",
-   "company": "Milestones in Recovery",
-   "location": "Hollywood, FL",
-   "area": "broward",
-   "fromMiami": 17,
-   "fromDavie": 6,
-   "payText": "$19 an hour",
-   "payMin": 19,
-   "payMax": 19,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "PRN"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-07T14:23:33.136Z",
-   "snippet": "Valid driver’s license with clean driving record. CPR/First Aid certification (or willingness to obtain upon hire). High school diploma or equivalent required.",
-   "url": "https://www.simplyhired.com/job/TjHDrFwwKeZAgu6PhRHHLX7pz40lt5dEvsgeNfToqTH_ffB08sboDQ",
-   "match": {
-    "pct": 50,
-    "covered": [
-     "Driver's license / transportation"
-    ],
-    "missing": [
-     "CPR / First Aid"
-    ],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-12T12:43:11.702Z"
-  },
-  {
    "id": "gh-4676863005",
    "source": "Acorn Health (company site)",
    "sourceKey": "greenhouse",
@@ -7403,7 +7501,6 @@
    },
    "firstSeen": "2026-12-04T20:11:55.474Z",
    "alsoOn": [
-    "Adzuna",
     "LinkedIn",
     "SimplyHired / Indeed"
    ]
@@ -7591,133 +7688,6 @@
    "firstSeen": "2026-12-13T09:13:28.527Z"
   },
   {
-   "id": "az-5990255346",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Pembroke Lakes, Broward County",
-   "area": "broward",
-   "fromMiami": 17,
-   "fromDavie": 6,
-   "payText": "$39520 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "flexible shifts: mornings, afternoons (2pm-7pm), and saturdays d & m’s mission is to help childr",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Flexible shifts: mornings, afternoons (2pm-7pm), and Saturdays D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Miramar, FL is looking to hire a part-time or full-time Registered Behavior Technician (RBT). Do you want more than a job? Would you like clear pay steps as you grow? Do you see yourself as a BCBA someday? If so, please read on! Join us i…",
-   "url": "https://www.adzuna.com/details/5990255346?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5990255342",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Hillcrest, Broward County",
-   "area": "broward",
-   "fromMiami": 17,
-   "fromDavie": 4,
-   "payText": "$41600 - $54080 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": true,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "afternoon shifts (2pm-7pm); morning and saturday shifts available d &",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Afternoon shifts (2pm-7pm); morning and Saturday shifts available D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Hollywood, FL is looking to hire a part-time or full-time bilingual (English and Spanish or Haitian Creole) Registered Behavior Technician (RBT). ¿Hablas español? Can you coach a family in the language they think in? Would you like you…",
-   "url": "https://www.adzuna.com/details/5990255342?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Bilingual Spanish",
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-6019248106",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician RBT- Part Time",
-   "company": "Butterfly Effects",
-   "location": "Pembroke Lakes, Broward County",
-   "area": "broward",
-   "fromMiami": 17,
-   "fromDavie": 6,
-   "payText": "$47840 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-23T20:35:28.000Z",
-   "snippet": "Registered Behavior Technician (RBT) Butterfly Effects' Mission is to make a socially significant change in the lives of children and families by hiring passionate, caring people to serve children and families affected by autism. We are seeking dedicated Registered Behavior Technicians, entry-level and experienced, to directly assist children with autism in honing vital skills like communication, social interaction, and self-care. Join us in collaborating with families to execute ABA based beha…",
-   "url": "https://www.adzuna.com/details/6019248106?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
-  },
-  {
    "id": "li-4505128903",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -7814,6 +7784,46 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-22T13:31:30.656Z"
+  },
+  {
+   "id": "az-6019248106",
+   "source": "Adzuna",
+   "sourceKey": "adzuna",
+   "direct": false,
+   "title": "Registered Behavior Technician RBT- Part Time",
+   "company": "Butterfly Effects",
+   "location": "Pembroke Lakes, Broward County",
+   "area": "broward",
+   "fromMiami": 17,
+   "fromDavie": 6,
+   "payText": "$47840 - $52000 a year",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-23T20:35:28.000Z",
+   "snippet": "Registered Behavior Technician (RBT) Butterfly Effects' Mission is to make a socially significant change in the lives of children and families by hiring passionate, caring people to serve children and families affected by autism. We are seeking dedicated Registered Behavior Technicians, entry-level and experienced, to directly assist children with autism in honing vital skills like communication, social interaction, and self-care. Join us in collaborating with families to execute ABA based beha…",
+   "url": "https://www.adzuna.com/details/6019248106?utm_medium=api&utm_source=91329da2",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "Autism / ASD experience",
+     "Experience with children"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "jsr-allZTmp5ZVJJRGo1VEdfWUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZWY1c1MGIyWkJSemM0WTFwVFNsWkxPVlYyTjJaWVZVRlhWbXM0U2pZM2JFOXJaMjR6WnpacUxWVnBWMEZuTkZGb2JXbDJaMnBoTkd0aFkzRmFaSFJJYkVOa1JuRjBVVE4xYzNkc1lWVkpTVVZyWmxKUlduY3RNM1pmWlVnMU1uYzFUMmxWZFdaSFFuQTRjVUpPTmtnd2N6bDJSVUl3UVVsd05HUm5RVVV6ZGpab1UxOFNGM1ZQVFhKaE9GUnNSMTlVVEhBNE5GQXRaVVJIYVVGekdpSkJTRTR3UlRkSFRXaG5Oeko2T0dob1JYUTBPWEZqTWtWblUybGlTbXh1UTNwUjo4ZDM5MjVlZA",
@@ -8370,49 +8380,6 @@
    "firstSeen": "2026-11-16T18:55:25.548Z"
   },
   {
-   "id": "sh-SKSWmSgQwK9_kCkF2xTVnowsxp5p0ENfA4zqSFBHp_-EK7dvT_3YBA",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Certified Behavioral Health Technician - Residential Treatment Center",
-   "company": "J&C Treatment Center",
-   "location": "Pembroke Pines, FL",
-   "area": "broward",
-   "fromMiami": 18,
-   "fromDavie": 5,
-   "payText": "$17 - $22 an hour",
-   "payMin": 17,
-   "payMax": 22,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [
-    "clinic"
-   ],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": null,
-   "scheduleHints": [
-    "part-time, overnight shift, full-time, evening shift, day shift"
-   ],
-   "posted": "2026-10-05T16:33:41.542Z",
-   "snippet": "CPR/First Aid certification required. Observe and report changes in clients’ behavior, mood, or safety to the appropriate clinical staff.",
-   "url": "https://www.simplyhired.com/job/SKSWmSgQwK9_kCkF2xTVnowsxp5p0ENfA4zqSFBHp_-EK7dvT_3YBA",
-   "match": {
-    "pct": 0,
-    "covered": [],
-    "missing": [
-     "CPR / First Aid"
-    ],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
-   },
-   "firstSeen": "2026-12-24T21:42:33.159Z"
-  },
-  {
    "id": "pbs-1007172",
    "source": "Team PBS (company site)",
    "sourceKey": "teampbs",
@@ -8558,94 +8525,8 @@
    "firstSeen": "2026-12-22T13:31:30.656Z",
    "alsoOn": [
     "SimplyHired / Indeed"
-   ]
-  },
-  {
-   "id": "az-5990255348",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Lead Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "West Hollywood, Broward County",
-   "area": "broward",
-   "fromMiami": 19,
-   "fromDavie": 3,
-   "payText": "$47840 - $56160 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
    ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "full-time, monday to friday, daytime and after-school field visits d & m’s mission is to help children with autis"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Full-time, Monday to Friday, with a weekly mentoring block D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Pembroke Pines, FL is looking to hire a full-time Lead Registered Behavior Technician (RBT). Do newer RBTs already come to you for help? Are you ready to get paid for it? Do you want to help keep quality high across a whole team? If so, pleas…",
-   "url": "https://www.adzuna.com/details/5990255348?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 67,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [
-     "Lead / senior technician role"
-    ],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z",
-   "alsoOn": []
-  },
-  {
-   "id": "az-5990255340",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavior Technician",
-   "company": "D & M Behavioral Solutions",
-   "location": "West Hollywood, Broward County",
-   "area": "broward",
-   "fromMiami": 19,
-   "fromDavie": 3,
-   "payText": "$37440 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "afternoon shifts (2pm-7pm); morning and saturday shifts optional d &",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Afternoon shifts (2pm-7pm); morning and Saturday shifts optional D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Pembroke Pines, FL is looking to hire a part-time or full-time Behavior Technician / ABA Therapist. Do you love working with kids? Would you rather help a child say their first words than ring up another sale? Are you looking for a care…",
-   "url": "https://www.adzuna.com/details/5990255340?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "stale": true
   },
   {
    "id": "sh-6V-P2KH0ipEWliBIest71p8IwMFllXCIk75wndFVZG_bb4RAqPyCtA",
@@ -8744,6 +8625,56 @@
    "firstSeen": "2026-11-07T20:20:26.834Z"
   },
   {
+   "id": "sh-TjHDrFwwKeZAgu6PhRHHLX7pz40lt5dEvsgeNfToqTH_ffB08sboDQ",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Behavioral Health Technician",
+   "company": "Milestones in Recovery",
+   "location": "Hollywood, FL",
+   "area": "broward",
+   "fromMiami": 20,
+   "fromDavie": 5,
+   "payText": "$19 an hour",
+   "payMin": 19,
+   "payMax": 19,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time",
+    "full-time",
+    "PRN"
+   ],
+   "setting": [
+    "clinic"
+   ],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "• weekday afternoons/evenings",
+    "1pm-10pm",
+    "2pm-10pm"
+   ],
+   "posted": "2026-12-07T14:23:33.136Z",
+   "snippet": "Behavioral Health Technician (BHT) \n Location: Cooper City & Pembroke Pines, FL\n Pay Rate: $19.00/hour\n Positions Available: Monday 1pm-10pm, Tuesday & Wednesday 2pm-10pm, with flexibility as needed for coverage.\n About Us \n Milestones in Recovery is a residential treatment facility specializing in eating disorder care. We provide a structured, supportive, and clinically integrated environment where clients can safely engage in recovery. Our team is collaborative, mission-driven, and committed to high-quality, compassionate care.\n Position Overview \n As a Behavioral Health Technician (BHT), yo",
+   "url": "https://www.simplyhired.com/job/TjHDrFwwKeZAgu6PhRHHLX7pz40lt5dEvsgeNfToqTH_ffB08sboDQ",
+   "match": {
+    "pct": 50,
+    "covered": [
+     "Driver's license / transportation",
+     "Session notes / documentation"
+    ],
+    "missing": [
+     "Level 2 background screening",
+     "CPR / First Aid"
+    ],
+    "variant": "clinic",
+    "variantLabel": "Clinic"
+   },
+   "firstSeen": "2026-12-12T12:43:11.702Z"
+  },
+  {
    "id": "pbs-1007116",
    "source": "Team PBS (company site)",
    "sourceKey": "teampbs",
@@ -8790,42 +8721,6 @@
     "variantLabel": "Clinic"
    },
    "firstSeen": "2026-11-07T20:20:26.834Z"
-  },
-  {
-   "id": "az-5989474855",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Dania Beach, Broward County",
-   "area": "broward",
-   "fromMiami": 20,
-   "fromDavie": 6,
-   "payText": "$45760 - $56160 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T07:20:07.000Z",
-   "snippet": "New Patterns ABA FL - Registered Behavior Technician (RBT) New Patterns ABA New Patterns ABA’s mission is to create meaningful and lasting change in the lives of children and families impacted by autism. We do this by hiring passionate, caring professionals who are committed to helping children grow, learn, and thrive. We are currently seeking dedicated Registered Behavior Technicians (RBTs) to work with young children diagnosed with autism. At New Patterns ABA, you’re not just joining another …",
-   "url": "https://www.adzuna.com/details/5989474855?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
   },
   {
    "id": "sh-Pg05nf0etFqYajQ6o3gXd0ljRyb4_ET6LtHr2nPGt-LVuydx1xED2Q",
@@ -8920,7 +8815,6 @@
    },
    "firstSeen": "2026-12-24T21:42:33.159Z",
    "alsoOn": [
-    "Adzuna",
     "SimplyHired / Indeed"
    ]
   },
@@ -9078,89 +8972,6 @@
    ]
   },
   {
-   "id": "az-5990255353",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Lead Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Lauderdale Isles, Broward County",
-   "area": "broward",
-   "fromMiami": 21,
-   "fromDavie": 1,
-   "payText": "$47840 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "afternoon shifts (2pm-7pm) plus monthly training hours d & m’s missio",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Afternoon shifts (2pm-7pm) plus monthly training hours D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Davie, FL is looking to hire a full-time or part-time Senior Registered Behavior Technician (RBT). Have you been an RBT for three years or more? Should your experience show up in your title and your paycheck? Are you ready for a direct track to L…",
-   "url": "https://www.adzuna.com/details/5990255353?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5990847377",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Part-Time Behavior Technician",
-   "company": "Bierman Autism Centers",
-   "location": "Princeton, Miami-Dade County",
-   "area": "miami-dade",
-   "fromMiami": 21,
-   "fromDavie": 38,
-   "payText": "$41600 - $47840 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [
-    "clinic"
-   ],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-05T03:12:36.000Z",
-   "snippet": "We’re building ‘the’ Teaching Hospital for pediatric therapy — a category of one by driving excellence in outcomes, developing clinicians, building payer trust, and embedding systems across what we do. *We are a very responsive employer! Occasionally our invitations for an interview go to your spam folder, so be on the lookout for our email correspondence inviting you to learn more We’re building ‘the’ Teaching Hospital for pediatric therapy — a category of one by driving excellence in outcomes…",
-   "url": "https://www.adzuna.com/details/5990847377?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Microsoft Office / technology"
-    ],
-    "missing": [],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
    "id": "jsr-TU14cEJPXzBDczZHRlRnd0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbWd0V0VzMWRHSjVaR3BoVWxjMFowZHRNVUp4UVdjMU1HVnFPSFozZEZodlRWUjRZazFGUTJkeE1VbzJabFpQUzBkRVVGUm5hSEo1UTJ4VGMwOTVNM1oxWTFOS1JEbDNWekJSV1hVMmR6bFVNbkpNWTJoeGFqTXhhRlpLTjNnd2NIcDZZWEpuYzBWaVpVZHlUazQyUkU1cVpVOU5hbmMzU1RKUVV6SXRRMDQwTVVwalJrMFNGMWREVVd4aE9ISklSR1JMTVhkUVFWQjFaSFZ3YVVGM0dpSkJTRTR3UlRkSGNsY3RURTF3Ulhwd2FXTnJNbUZOTm1Kc2FFRXlibEJGUzIxMzplNzE2NTVkYQ",
    "source": "Google Jobs · Indeed",
    "sourceKey": "jsearch",
@@ -9203,6 +9014,56 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-18T12:17:09.178Z",
+   "alsoOn": [
+    "SimplyHired / Indeed"
+   ]
+  },
+  {
+   "id": "jsr-MUxpLXZxVWZ1eHVNQk11ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbms1UWtFM05rVmhUV0pzZG5sU01ETm5iVGN4YmtKT1RWQXRNM1F4VW5scWNqY3dZbXhKU0dRNWEyaDRhRlJTWW5oRU9WZElPVjlKYVZKVWNVeHVTeTFyV1doWVpraEdaSG93VUVkNVkzbFJXbTR5Y3pjemQxbERhMU5yVEVKb00wNVFMVll6TUVvM1ZtRkpkRVJWZUhSNVVuUlNUbGhmVUhGWlpFdHNkRmxKTjB0UE4xY1NGMUp5UldOaE4ySTFRamRMWDNKMVJWQXdaa3g2Y1ZGbkdpSkJTRTR3UlRkSFJEVkZla3B5YTNkV2NXSXpRM1JaTkhwd2JIbEVlamwwUVZKbjowNDVjZTU3NA",
+   "source": "Google Jobs · ZipRecruiter",
+   "sourceKey": "jsearch",
+   "direct": false,
+   "title": "Registered behavior technician",
+   "company": "New Patterns ABA FL",
+   "location": "Davie, FL",
+   "area": "broward",
+   "fromMiami": 22,
+   "fromDavie": 2,
+   "payText": "$22 - $28 an hour",
+   "payMin": 22,
+   "payMax": 28,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time"
+   ],
+   "setting": [
+    "in-home"
+   ],
+   "bilingual": false,
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-04T00:00:00.000Z",
+   "snippet": "Registered Behavior Technician (RBT) or Behavior Technician (Part-Time):\n\nDescription:\n\nWe're seeking dedicated and compassionate Registered Behavior Technicians (RBTs) and Behavior Technicians to join our team. As an RBT, you will work under the supervision of a Board Certified Behavior Analyst (BCBA) to implement individualized treatment plans for clients.\n\nKey Responsibilities:\n\n• Provide 1:1 therapy to clients in-home and community-based settings\n• Implement individualized ABA treatment plans designed by a BCBA\n• Collect and record data on client progress and behaviors\n• Assist in the deve",
+   "url": "https://www.ziprecruiter.com/c/New-Patterns-ABA-FL/Job/Registered-Behavior-Technician-(RBT)/-in-Davie,FL?jid=7968d58245c593ae",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Behavior intervention plans",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Developmental disabilities",
+     "Microsoft Office / technology"
+    ],
+    "missing": [],
+    "variant": "inhome",
+    "variantLabel": "In-home"
+   },
+   "firstSeen": "2026-12-21T22:12:51.178Z",
    "alsoOn": [
     "SimplyHired / Indeed"
    ]
@@ -9497,8 +9358,7 @@
    },
    "firstSeen": "2026-12-22T08:25:17.719Z",
    "alsoOn": [
-    "LinkedIn",
-    "SimplyHired / Indeed"
+    "LinkedIn"
    ]
   },
   {
@@ -9650,59 +9510,7 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-15T22:44:45.605Z",
-   "alsoOn": [
-    "Adzuna"
-   ]
-  },
-  {
-   "id": "jsr-MUxpLXZxVWZ1eHVNQk11ekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbms1UWtFM05rVmhUV0pzZG5sU01ETm5iVGN4YmtKT1RWQXRNM1F4VW5scWNqY3dZbXhKU0dRNWEyaDRhRlJTWW5oRU9WZElPVjlKYVZKVWNVeHVTeTFyV1doWVpraEdaSG93VUVkNVkzbFJXbTR5Y3pjemQxbERhMU5yVEVKb00wNVFMVll6TUVvM1ZtRkpkRVJWZUhSNVVuUlNUbGhmVUhGWlpFdHNkRmxKTjB0UE4xY1NGMUp5UldOaE4ySTFRamRMWDNKMVJWQXdaa3g2Y1ZGbkdpSkJTRTR3UlRkSFJEVkZla3B5YTNkV2NXSXpRM1JaTkhwd2JIbEVlamwwUVZKbjowNDVjZTU3NA",
-   "source": "Google Jobs · ZipRecruiter",
-   "sourceKey": "jsearch",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Davie, FL",
-   "area": "broward",
-   "fromMiami": 22,
-   "fromDavie": 2,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [
-    "in-home"
-   ],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T00:00:00.000Z",
-   "snippet": "Registered Behavior Technician (RBT) or Behavior Technician (Part-Time):\n\nDescription:\n\nWe're seeking dedicated and compassionate Registered Behavior Technicians (RBTs) and Behavior Technicians to join our team. As an RBT, you will work under the supervision of a Board Certified Behavior Analyst (BCBA) to implement individualized treatment plans for clients.\n\nKey Responsibilities:\n\n• Provide 1:1 therapy to clients in-home and community-based settings\n• Implement individualized ABA treatment plans designed by a BCBA\n• Collect and record data on client progress and behaviors\n• Assist in the deve",
-   "url": "https://www.ziprecruiter.com/c/New-Patterns-ABA-FL/Job/Registered-Behavior-Technician-(RBT)/-in-Davie,FL?jid=7968d58245c593ae",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Behavior intervention plans",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Developmental disabilities",
-     "Microsoft Office / technology"
-    ],
-    "missing": [],
-    "variant": "inhome",
-    "variantLabel": "In-home"
-   },
-   "firstSeen": "2026-12-21T22:12:51.178Z",
-   "alsoOn": [
-    "Adzuna"
-   ]
+   "alsoOn": []
   },
   {
    "id": "jsr-bDFKeG1ZaTRRMmRlTWhqUUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZV1pQWkZoR1RtRmZhRUV6YTFGV1IwNUdWRmx4UVRKblNtbHBaREpJY2paMlJtNXdNM1pCYVVWcFRVRXliMVUxVFhWWWNrTlBaRjl0T0c1aFpYWmhVMDg1TlZobGRFODVXRTVtTXpWVFNVVndhV3RHYzI1VVFUSkpkMGxYYUhKRVgwRjFiVGRxYjBnemVUaDNaSE5NUTIxTVEzbFZaRjlzWDBscFJtMXFRa05HUVdOUFNXd1NGMG94VFhKaE9VdFpRM1JmWlRWT2IxQXhaa05JTFVGckdpSkJTRTR3UlRkSWR6UkViVlJpTW5kNGRtUjNVMTgyZUV4dmVGUnhkak5VVmtsbjo0OGY5NGVlOA",
@@ -10177,7 +9985,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "jsr-eGdWYUFVX2JVenFpUEJRUEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXV1JuYWs5c2MzSm1ZM1F4WkdadFRuWkJjSFJpTVUxSFlrVlBRbUZqZVZCS2VrdEtiM3BSTFZSdWVHczNXbEZJU0dWS1pqQnRUWHBaTjNkellteDZPRk51YWtkTFVUSlFjbFYxZVdoQ1dHZDNkVGt0VldweVYxTllYMGxSTldoSFJ6UTFUVWwyYlZWalZrZDRNblp1VlZjeWQxTTVMVTVVVjJsV1duRXpZVk10WlVWZlVuRVNGMHRWVVcxaExWTjRUemxsWmpWT2IxQnVaak41TmxGekdpSkJTRTR3UlRkSVQwZ3lOelprUTNkMVVVNUZjSGxYYURaemRUSXlWSE15UTA5MzozZDI3ZWVjYQ",
@@ -10417,10 +10226,7 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-24T11:30:14.514Z",
-   "alsoOn": [
-    "Adzuna"
-   ]
+   "firstSeen": "2026-12-24T11:30:14.514Z"
   },
   {
    "id": "jsr-clJGRmhSUXVQbXUtY3V5aEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbnBQYzIxcFZrUnVTRkpPVDI1b1FWaHdTME5uWW1Rd1ZXOUVSVlZrTFRab2RqQnlVRVF4YVV0UFYwdFdXbUpKV0RnMGNUZDRXbkJJUnpsU2VWbExiazFGWms4MmVYUmxjME0xVlVoVFVrWXpRMkZGTVVSc2RFSktlRmgyU0RVdFEycDZSelV3WVdWblJFZHhiRXcxVkVoc2JGQnRTRXB5WDFORE5GZFdibFIwU1hweVh6a1NGM2gwUldSaE9HWm5SWEpIZDNkamMxQnpkVU5DYjBFNEdpSkJTRTR3UlRkSWFqZ3RTQzE1ZDFWSk1rRjRWRGhTVFVobGJYaE9SbUZ0TVdWbjoyMzlmODQ1NQ",
@@ -10682,35 +10488,24 @@
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
-    "part-time",
-    "full-time"
+    "part-time"
    ],
-   "setting": [
-    "clinic"
-   ],
+   "setting": [],
    "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "12:45pm - 4:45pm."
-   ],
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
    "posted": "2026-12-15T20:50:07.214Z",
-   "snippet": "We are looking for playful, high-energy Behavior Technicians or RBTs seeking part-time employment at our Plantation location!. Hours: 12:45pm - 4:45pm. You must have a passion for helping kids learn and have fun! If this describes you and you are looking for an ABA company that makes you love coming to work each day, please apply and include a cover letter explaining why you are a good fit for SOS!\nRequirements: \n • \nMust be Available Mon-Fri 12:45pm - 4:45pm.\n• \nAt least 18 years old.\n• \nFluent in English.\n• \nReliable Transportation.\n• \nBackground Screening Required - https://info.flclearingh",
+   "snippet": "Company paid BLS / CPR certification. We also encourage high parent involvement and allow parents to watch their child’s therapy live from our parent viewing…",
    "url": "https://www.simplyhired.com/job/WuG4BMxV_NOMEHmDTI3TfuE7EUeIn6ZOoWBD9YDAF0Dr6uDdo5qmJQ",
    "match": {
-    "pct": 67,
-    "covered": [
-     "Driver's license / transportation",
-     "NET",
-     "Autism / ASD experience",
-     "BCBA supervision"
-    ],
+    "pct": 0,
+    "covered": [],
     "missing": [
-     "Level 2 background screening",
      "CPR / First Aid"
     ],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
+    "variant": "master",
+    "variantLabel": "Master"
    },
    "firstSeen": "2026-12-15T22:44:45.605Z"
   },
@@ -10733,43 +10528,22 @@
    "jobTypes": [
     "full-time"
    ],
-   "setting": [
-    "in-home",
-    "clinic"
-   ],
-   "bilingual": true,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "full-time, 30+ hours: school-day and after-school shifts, monday to friday"
-   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
    "posted": "2026-09-15T12:48:09.392Z",
-   "snippet": "Full-time, 30+ hours: school-day and after-school shifts, Monday to Friday \nDM's mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community.\nDM Behavioral Solutions of Plantation, FL is looking to hire a full-time Registered Behavior Technician (RBT). Are you tired of cancellations eating your paycheck? Do you want a full, stable caseload of 30 or more hours a week? Would you like a BCBA who actually shows up for you? If so, please read on!\nJoin us in partnering with families to carry out ABA tr",
+   "snippet": "Transportation: Valid Florida driver license, reliable car, and auto insurance. Teaches communication, social, play, and daily living skills through play-based…",
    "url": "https://www.simplyhired.com/job/mhBENMp83BlUnZ7av2cYjl0agmjqTN-e4L62IYKqCZ3HUWHC4Dq3oQ",
    "match": {
-    "pct": 88,
+    "pct": 100,
     "covered": [
-     "RBT certification",
-     "Driver's license / transportation",
-     "Data collection",
-     "Behavior intervention plans",
-     "Skill acquisition",
-     "DTT",
-     "Bilingual Spanish",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Session notes / documentation",
-     "Reinforcement / prompting",
-     "Crisis / safety / de-escalation",
-     "Psychology background",
-     "Experience with children"
+     "Driver's license / transportation"
     ],
-    "missing": [
-     "Level 2 background screening",
-     "Lead / senior technician role"
-    ],
-    "variant": "inhome",
-    "variantLabel": "In-home"
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
    },
    "firstSeen": "2026-12-25T07:53:58.460Z"
   },
@@ -11261,46 +11035,6 @@
    "firstSeen": "2026-11-07T20:20:26.834Z"
   },
   {
-   "id": "sh-5TiClGjkaGHCgdmxQzzpTMBqBl4cuaX3RyQxfZMOhEobK4HI4NG4oA",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Behavioral Health Technician - BHT - 7am-3pm Shift",
-   "company": "House of Hope Inc",
-   "location": "Fort Lauderdale, FL",
-   "area": "broward",
-   "fromMiami": 25,
-   "fromDavie": 7,
-   "payText": "$17.50 an hour",
-   "payMin": 17.5,
-   "payMax": 17.5,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [
-    "clinic"
-   ],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "7am-3pm"
-   ],
-   "posted": "2026-12-22T15:01:07.667Z",
-   "snippet": "Observe client behavior and activity by patrolling the perimeter and dorms, and alert clinical staff to any concerns about clients’ health, safety, or wellbeing…",
-   "url": "https://www.simplyhired.com/job/5TiClGjkaGHCgdmxQzzpTMBqBl4cuaX3RyQxfZMOhEobK4HI4NG4oA",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
-   },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
-  },
-  {
    "id": "jsr-OFROcm5OMGVXZnBEQ3RpMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa1V3V0hveWFFdzFOemhaVDBKSlRWVTRRMWhPWDNOSmJ6WklTSFZ0VFRSMWQxcHpRVWxvTFUxTFRGcEdaVjluUmpNMmFYTk1iMk00ZEVKVVEzaHVWMFpsU1ZSNloyMXRNakZhYjB4eE4ycGtZMEZLT1MwdFltSklZMnhIWjFkUVZYQmhYekJKYVVKc1FrRkRjRXcxVlhSUGN6QjJkSEU1TjBRdGNWZG9Na0ZIYzBWWVZtd1NGM2gwUldSaE9HWm5SWEpIZDNkamMxQnpkVU5DYjBFNEdpSkJTRTR3UlRkR1pFYzJMV0pHZUdaa1VuaDFSVFI1VUMxcE1ERk5RM042Y0ZWUjoxOGE0MmVjNw",
    "source": "Google Jobs · SimplyHired",
    "sourceKey": "jsearch",
@@ -11352,6 +11086,44 @@
    "alsoOn": [
     "Google Jobs · Indeed"
    ]
+  },
+  {
+   "id": "sh-6eY4qCUj9GjNGN0C7G9PQit9BOUUAqTxfsUhMseZBUiZ9LOjjAEeXg",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Mental Health Behavioral Health Technician (MHT / BHT)",
+   "company": "evolutions treatment center",
+   "location": "Fort Lauderdale, FL",
+   "area": "broward",
+   "fromMiami": 25,
+   "fromDavie": 7,
+   "payText": "From $16 an hour",
+   "payMin": 16,
+   "payMax": 16,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": null,
+   "scheduleHints": [
+    "full-time, evenings as needed, evening shift"
+   ],
+   "posted": "2026-12-07T14:19:39.992Z",
+   "snippet": "Assist in the monitoring of the patients, adherence to local, state and federal accreditation standards and perform safety checks as needed, assist that the…",
+   "url": "https://www.simplyhired.com/job/6eY4qCUj9GjNGN0C7G9PQit9BOUUAqTxfsUhMseZBUiZ9LOjjAEeXg",
+   "match": {
+    "pct": null,
+    "covered": [],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "jsr-UFVQcTBQb2V3a3NVb1p6NUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVXBHZGpCWWNWSkplbEYwUTFkWWNFTjBkbFV0YWw5dE1rRkNSRWt5ZVUxMWRqVnBOVEpYV1c5M1F6WnZiM05XZEROT2R6WnRTRTAyZW01UmIyUnBPVEpmU21kNVZVVlRlbGxwTmxkSmQxSllkV1pVZDBaSWMxSkhZa3BEU0hac1YyMWhZbE5QWkZwUGNFcGZWbTEzWldsdVlsOUdja1JUTlhOdVpYTldPRVEwWmtaVVdEWVNGM2gwUldSaE9HWm5SWEpIZDNkamMxQnpkVU5DYjBFNEdpSkJTRTR3UlRkSFNrUk5TalZ5UzNOaFMyWktWalpRYVZsRlFURnZabDlOTW1aQjpkZjc3NTZlZQ",
@@ -11989,124 +11761,6 @@
    "firstSeen": "2026-12-24T11:30:14.514Z"
   },
   {
-   "id": "az-5989474752",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Fort Lauderdale, Broward County",
-   "area": "broward",
-   "fromMiami": 25,
-   "fromDavie": 8,
-   "payText": "$45760 - $56160 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T07:20:06.000Z",
-   "snippet": "New Patterns ABA FL - New Patterns ABA is looking for caring, dedicated, and dependable Registered Behavior Technicians (RBTs) and Behavior Technicians to join our growing team! This is a wonderful opportunity to make a meaningful difference in the lives of children and families while gaining hands-on experience in the field of Applied Behavior Analysis (ABA). Position Overview: As part of our team, you will work under the guidance and supervision of a Board Certified Behavior Analyst (BCBA) to…",
-   "url": "https://www.adzuna.com/details/5989474752?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "BCBA supervision"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-6007865381",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician",
-   "company": "Success On The Spectrum",
-   "location": "Cooper City, Broward County",
-   "area": "broward",
-   "fromMiami": 25,
-   "fromDavie": 4,
-   "payText": "$41600 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "12:45pm - 4:45pm."
-   ],
-   "posted": "2026-12-17T01:47:16.000Z",
-   "snippet": "We are looking for playful, high-energy Behavior Technicians or RBTs seeking part-time employment at our Plantation location!. Hours: 12:45pm - 4:45pm. You must have a passion for helping kids learn and have fun! If this describes you and you are looking for an ABA company that makes you love coming to work each day, please apply and include a cover letter explaining why you are a good fit for SOS! Requirements: Must be Available Mon-Fri 12:45pm - 4:45pm. At least 18 years old. Fluent in Englis…",
-   "url": "https://www.adzuna.com/details/6007865381?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-17T10:38:50.048Z"
-  },
-  {
-   "id": "az-5990255338",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Fort Lauderdale, Broward County",
-   "area": "broward",
-   "fromMiami": 25,
-   "fromDavie": 8,
-   "payText": "$39520 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "part-time afternoon shifts (2pm-7pm), monday to friday d & m’s mission is to he",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Part-time afternoon shifts (2pm-7pm), Monday to Friday D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Fort Lauderdale, FL is looking to hire a part-time Registered Behavior Technician (RBT). Are you a certified RBT looking for steady part-time hours? Do you need a schedule that fits around your classes or your own kids? Would you like your mornin…",
-   "url": "https://www.adzuna.com/details/5990255338?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z",
-   "alsoOn": []
-  },
-  {
    "id": "li-4501542129",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -12158,72 +11812,46 @@
    "firstSeen": "2026-12-19T08:45:12.529Z"
   },
   {
-   "id": "az-5989474789",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
+   "id": "sh-bVrgqGQngfzxL9v0wD13W7OI7CnW5fBYYZalxsQen1c8X2EIvXG7rg",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
    "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Lauderhill, Broward County",
+   "title": "Male RBT- Fort Lauderdale-Afternoon case- Active boy-Drug Test",
+   "company": "Autism Family",
+   "location": "Fort Lauderdale, FL",
    "area": "broward",
-   "fromMiami": 26,
+   "fromMiami": 25,
    "fromDavie": 7,
-   "payText": "$45760 - $56160 a year",
+   "payText": "",
    "payMin": null,
    "payMax": null,
    "hoursMin": null,
    "hoursMax": null,
-   "jobTypes": [],
+   "jobTypes": [
+    "full-time"
+   ],
    "setting": [],
    "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T07:20:06.000Z",
-   "snippet": "New Patterns ABA FL - New Patterns ABA FL Opportunity for Registered Behavior Technician (RBT)! New Patterns ABA is seeking caring, dedicated, and dependable Registered Behavior Technicians (RBTs) and Behavior Technicians to join our growing team! This is a fantastic opportunity to make a meaningful difference in the lives of children and families while gaining hands-on experience in the field of Applied Behavior Analysis (ABA). Position Overview: As part of our team, you will work under the gu…",
-   "url": "https://www.adzuna.com/details/5989474789?utm_medium=api&utm_source=91329da2",
+   "afternoon": 2,
+   "shift": "afternoon",
+   "scheduleHints": [
+    "male rbt- fort lauderdale-afternoon case- active boy-drug test"
+   ],
+   "posted": "2026-10-22T22:27:37.544Z",
+   "snippet": "Active RBT certification (Registered Behavior Technician) required. CPR/First Aid certification preferred. Engage the client in fun, structured activities that…",
+   "url": "https://www.simplyhired.com/job/bVrgqGQngfzxL9v0wD13W7OI7CnW5fBYYZalxsQen1c8X2EIvXG7rg",
    "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
+    "pct": 50,
+    "covered": [
+     "RBT certification"
+    ],
+    "missing": [
+     "CPR / First Aid"
+    ],
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5989474705",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Plantation, Broward County",
-   "area": "broward",
-   "fromMiami": 26,
-   "fromDavie": 7,
-   "payText": "$45760 - $58240 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T07:20:06.000Z",
-   "snippet": "New Patterns ABA FL - Registered Behavior Technician (RBT) / Behavior Technician Company: New Patterns ABA At New Patterns ABA , we are dedicated to providing high-quality, compassionate care to children and families. We are currently seeking Registered Behavior Technicians (RBTs) and Behavior Technicians who are passionate about helping others and eager to grow in the field of Applied Behavior Analysis (ABA). About the Role: As a valued member of our team, you will work closely with a Board Ce…",
-   "url": "https://www.adzuna.com/details/5989474705?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "firstSeen": "2026-12-23T10:00:16.200Z"
   },
   {
    "id": "az-6001367651",
@@ -12259,7 +11887,8 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "sh-38xrP2ZIDjaua3jyBEEAxO1Nz_uSIWDjRd2ZjrMmBI_72jW9X38Low",
@@ -12436,7 +12065,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-20T05:09:47.687Z"
+   "firstSeen": "2026-12-20T05:09:47.687Z",
+   "stale": true
   },
   {
    "id": "az-5993407188",
@@ -12474,7 +12104,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "pbs-1033477",
@@ -12560,7 +12191,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
+   "firstSeen": "2026-12-25T07:53:58.460Z",
+   "stale": true
   },
   {
    "id": "az-5992466898",
@@ -12594,7 +12226,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "az-6002104087",
@@ -12630,59 +12263,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
-  },
-  {
-   "id": "sh-bVrgqGQngfzxL9v0wD13W7OI7CnW5fBYYZalxsQen1c8X2EIvXG7rg",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Male RBT- Fort Lauderdale-Afternoon case- Active boy-Drug Test",
-   "company": "Autism Family",
-   "location": "Fort Lauderdale, FL",
-   "area": "broward",
-   "fromMiami": 27,
-   "fromDavie": 6,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [
-    "clinic"
-   ],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "male rbt- fort lauderdale-afternoon case- active boy-drug test"
-   ],
-   "posted": "2026-10-22T22:27:37.544Z",
-   "snippet": "About the Role: \n Autism Family is looking for a passionate and energetic Male Registered Behavior Technician (RBT) to work with an active boy with Autism Spectrum Disorder (ASD) in Fort Lauderdale, FL. This is an afternoon case - a fantastic opportunity to make a real, meaningful impact in a child's life while doing work that truly matters.\n Responsibilities: \n • Implement ABA (Applied Behavior Analysis) therapy programs under the supervision of a BCBA\n• Work one-on-one with an active male client with ASD during afternoon sessions\n• Collect accurate behavioral data and document session progre",
-   "url": "https://www.simplyhired.com/job/bVrgqGQngfzxL9v0wD13W7OI7CnW5fBYYZalxsQen1c8X2EIvXG7rg",
-   "match": {
-    "pct": 90,
-    "covered": [
-     "RBT certification",
-     "Data collection",
-     "Behavior intervention plans",
-     "Skill acquisition",
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Reinforcement / prompting",
-     "Experience with children",
-     "Developmental disabilities"
-    ],
-    "missing": [
-     "CPR / First Aid"
-    ],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
-   },
-   "firstSeen": "2026-12-23T10:00:16.200Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "sh-w26iqorQy9EBX3ZMcPmid3ZsaFRsGRCJeZ1FEx9GhlAS6sbahV4xew",
@@ -12815,41 +12397,6 @@
    "firstSeen": "2026-12-23T04:50:28.335Z"
   },
   {
-   "id": "ta-646129271515318802",
-   "source": "Talent.com",
-   "sourceKey": "talent",
-   "direct": false,
-   "title": "RBT/BT",
-   "company": "RBT/BT",
-   "location": "Sunrise, FL, US",
-   "area": "broward",
-   "fromMiami": 28,
-   "fromDavie": 7,
-   "payText": "$25.00 hour",
-   "payMin": 20,
-   "payMax": 25,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": null,
-   "snippet": "Join the Little Rays ABA Team!. Registered Behavior Technicians (RBT) / Behavior Technicians (BT). Competitive($20 To $25 Hourly). Florida! Be part of a growing team thats dedicated to transforming... Show more",
-   "url": "https://www.talent.com/view?id=646129271515318802",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-18T12:17:09.178Z",
-   "stale": true
-  },
-  {
    "id": "sh-1eYyhljvb2G_fM-_7Nvm_e4qEld6SogcNgzmpIFuPoATZdva-1QVMA",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -12931,80 +12478,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
-  },
-  {
-   "id": "az-5986934832",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavior Technician - BT - Full-Time",
-   "company": "ICBD",
-   "location": "Homestead, Miami-Dade County",
-   "area": "miami-dade",
-   "fromMiami": 30,
-   "fromDavie": 46,
-   "payText": "$40248 - $47008 a year",
-   "payMin": 19.35,
-   "payMax": 21.4,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": "both",
-   "scheduleHints": [
-    "10 AM - 8:00 PM",
-    "9:00 AM - 5:00 PM"
-   ],
-   "posted": "2026-12-02T19:40:49.000Z",
-   "snippet": "Behavior Technician - BT - Full-Time ABA Centers of Florida Homestead, FL *Required availability: Monday - Friday, 10 AM - 8:00 PM; potential Saturdays, 9:00 AM - 5:00 PM Starting rate of $19.35/hour for BTs Starting rate of $21.40/hour for RBTs Final compensation will be determined by a candidate’s experience, training, and educational credentials* Growth Opportunity in Healthcare—Will Train! Do you love working with kids? Looking for a new career in healthcare with a stable, growing company t…",
-   "url": "https://www.adzuna.com/details/5986934832?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5991011538",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Tamarac, Broward County",
-   "area": "broward",
-   "fromMiami": 30,
-   "fromDavie": 9,
-   "payText": "$45760 - $58240 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-05T07:12:36.000Z",
-   "snippet": "New Patterns ABA FL - Registered Behavior Technician (RBT) / Behavior Technician Company: New Patterns ABA FL At New Patterns ABA FL, we are dedicated to providing high-quality, compassionate care to children and families. We are currently seeking Registered Behavior Technicians (RBTs) and Behavior Technicians who are passionate about helping others and eager to grow in the field of Applied Behavior Analysis (ABA). About the Role: As a valued member of our team, you will work closely with a Boa…",
-   "url": "https://www.adzuna.com/details/5991011538?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "sh-RPBNlBsB8CkH61z46ayeE60XhLGBA__yKUQXrHsSwFefCZO99kmapg",
@@ -13097,6 +12572,44 @@
     "variantLabel": "Clinic"
    },
    "firstSeen": "2026-12-05T16:41:05.497Z"
+  },
+  {
+   "id": "sh-Hg4HQCr1zYrBf_wTkc98iFjUSRSiTQa_9zZDi7A8w2n9VsUsQYgdqQ",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Behavior Technician - BT - Full-Time",
+   "company": "ICBD",
+   "location": "Tamarac, FL",
+   "area": "broward",
+   "fromMiami": 31,
+   "fromDavie": 10,
+   "payText": "$40,248 - $47,008 a year",
+   "payMin": 19.35,
+   "payMax": 22.6,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-03-04T02:57:24.436Z",
+   "snippet": "Reliable transportation with valid driver’s license and insurance. Registered Behavior Technician (RBT): Active certification in good standing; 1 week of paid…",
+   "url": "https://www.simplyhired.com/job/Hg4HQCr1zYrBf_wTkc98iFjUSRSiTQa_9zZDi7A8w2n9VsUsQYgdqQ",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "Driver's license / transportation"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "li-4464655113",
@@ -13302,9 +12815,7 @@
     "variantLabel": "In-home"
    },
    "firstSeen": "2026-12-24T11:30:14.514Z",
-   "alsoOn": [
-    "Adzuna"
-   ]
+   "alsoOn": []
   },
   {
    "id": "jsr-MHQ4cWJ6NVV3M0JKLXZYLUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXa2RMUjFORWExVkZUalE0VFRGVFZIWnBhREZGTFd4M1NEQnFZV2Q1Vm1SU1RrRnlRelF0TmxONlZVUTJhbU5JZVMwM1owSjRkMFpqWjBSUGNsTlBXa3BQTXpVd1dUVkRNV1Y2VldKMlZXMTVXa2hDU2tsdk5sWktjMWROV0hVMmNGQkJSVXBIYVZnM1NVWmtSakpHU3pKd1MzUXRVRGR5VTAxR01YUmpaMnRHTUVoTGMxa1NGMlEyVVhCaE9UWjNUeTFUY25GMGMxQTNTbmx4TFVFd0dpSkJTRTR3UlRkSVJ6bEdObWh4U1daNkxWWmtUazV3TWpOdVNISTRRbTh5YlRkbjozZDI3ZWVjYQ",
@@ -13353,47 +12864,44 @@
    ]
   },
   {
-   "id": "sh-84-OSmfvbaAYO9xZ1isHahA4wkMcbFYuvAEoIzhD2WaR3CVePUO30w",
+   "id": "sh-2rvzSNJwn5HS-thNz1gKWkWoIYp2QA0jSY_s-46jg_eZ3nhSDu505g",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
    "direct": false,
-   "title": "RBT Applied Behavior Analysis Therapist",
-   "company": "Miami Behavioral Services LLC.",
-   "location": "Pompano Beach, FL",
+   "title": "Registered Behavior Technician (RBT) - Margate",
+   "company": "MOD Behavior ABA",
+   "location": "Margate, FL",
    "area": "broward",
    "fromMiami": 33,
-   "fromDavie": 14,
-   "payText": "$25 - $30 an hour",
-   "payMin": 25,
+   "fromDavie": 13,
+   "payText": "$26 - $30 an hour",
+   "payMin": 26,
    "payMax": 30,
-   "hoursMin": 30,
-   "hoursMax": 30,
+   "hoursMin": null,
+   "hoursMax": null,
    "jobTypes": [
+    "part-time",
     "full-time"
    ],
-   "setting": [
-    "in-home"
-   ],
+   "setting": [],
    "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "immediate start - afternoon case"
-   ],
-   "posted": "2026-12-21T16:33:25.233Z",
-   "snippet": "RBT NEEDED - POMPANO BEACH, FL\n IMMEDIATE START - AFTERNOON CASE \n Miami Behavioral Services LLC is currently seeking a Registered Behavior Technician (RBT) for an immediate opening case in Aventura, FL.\n Position Details: \n • Location: Pompano Beach, FL\n• Schedule: Afternoon hours\n• Hours: 30 hours per week\n• Setting: In-home ABA services\n• Start Date: Immediately\n Requirements: \n • Must be fluent in English\n• Active Medicaid provider\n• Active RBT certification\n• Must reside in or near Pompano Beach, FL\n Interested candidates should email their resume and completed application to:\n humanresou",
-   "url": "https://www.simplyhired.com/job/84-OSmfvbaAYO9xZ1isHahA4wkMcbFYuvAEoIzhD2WaR3CVePUO30w",
+   "afternoon": 1,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-10-26T08:28:37.173Z",
+   "snippet": "A valid driver's license, reliable personal vehicle, and proof of auto insurance. Bachelor's degree OR current enrollment in a B.A. or B.S. program (especially…",
+   "url": "https://www.simplyhired.com/job/2rvzSNJwn5HS-thNz1gKWkWoIYp2QA0jSY_s-46jg_eZ3nhSDu505g",
    "match": {
     "pct": 100,
     "covered": [
-     "RBT certification",
-     "Medicaid"
+     "Driver's license / transportation",
+     "Bachelor's degree"
     ],
     "missing": [],
-    "variant": "inhome",
-    "variantLabel": "In-home"
+    "variant": "master",
+    "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-25T07:53:58.460Z"
   },
   {
    "id": "sh-QfyzIrVJwJUFz3SlZKD0ML1LTmka-QHOturRQBNr6NU2NrbmVrdqHQ",
@@ -13434,6 +12942,62 @@
    "firstSeen": "2026-12-24T21:42:33.159Z"
   },
   {
+   "id": "li-4498924329",
+   "source": "LinkedIn",
+   "sourceKey": "linkedin",
+   "direct": false,
+   "title": "Lead Registered Behavior Technician (RBT)",
+   "company": "D & M Behavioral Solutions",
+   "location": "Pompano Beach, FL",
+   "area": "broward",
+   "fromMiami": 33,
+   "fromDavie": 14,
+   "payText": "",
+   "payMin": 25,
+   "payMax": 27,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [
+    "in-home",
+    "clinic"
+   ],
+   "bilingual": true,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-05T00:00:00.000Z",
+   "snippet": "Full-time, Monday to Friday, North Broward\n D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community.\nD & M Behavioral Solutions of Margate, FL is looking to hire a full-time Lead Registered Behavior Technician (RBT). Would you like to help build a team from the ground up? Do you live in North Broward? Are you ready to be our clinical eyes and ears there? If so, please read on!\nJoin us as the field leader who helps our RBTs deliver consistent, high-quality ABA for every family.\nWhy Wor",
+   "url": "https://www.linkedin.com/jobs/view/4498924329",
+   "match": {
+    "pct": 87,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Skill acquisition",
+     "DTT",
+     "Bilingual Spanish",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Session notes / documentation",
+     "Reinforcement / prompting",
+     "Crisis / safety / de-escalation",
+     "Psychology background",
+     "Experience with children"
+    ],
+    "missing": [
+     "Level 2 background screening",
+     "Lead / senior technician role"
+    ],
+    "variant": "inhome",
+    "variantLabel": "In-home"
+   },
+   "firstSeen": "2026-12-14T15:58:16.216Z"
+  },
+  {
    "id": "sh-5oc8Noe6KUjozx1_01IzYh67U_o1SEVdX8iCcejRBpHldwkN6KOtlg",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -13447,7 +13011,7 @@
    "payText": "$17 - $25 an hour",
    "payMin": 17,
    "payMax": 25,
-   "hoursMin": null,
+   "hoursMin": 30,
    "hoursMax": null,
    "jobTypes": [
     "part-time",
@@ -13459,7 +13023,7 @@
    "shift": null,
    "scheduleHints": [],
    "posted": "2026-02-27T15:45:40.937Z",
-   "snippet": "Hands-on experience for independent caseload readiness. Client matching based on your availability. At WeEvolve, we invest in top-tier systems, technology, and…",
+   "snippet": "Client matching based on your availability. Work 1:1 with children using ABA strategies. Flexible Schedules: Full-Time (30+ hrs/week) or Part-Time (15+ hrs/week…",
    "url": "https://www.simplyhired.com/job/5oc8Noe6KUjozx1_01IzYh67U_o1SEVdX8iCcejRBpHldwkN6KOtlg",
    "match": {
     "pct": null,
@@ -13571,44 +13135,6 @@
     "variantLabel": "In-home"
    },
    "firstSeen": "2026-11-07T20:20:26.834Z"
-  },
-  {
-   "id": "sh-SHblaAZmY4LA4TQ46ia6gr-KFgmNNmGkqYqRpE8z5SBcL_EiTMGmsw",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "IMMEDIATE HIRING: REGISTERED BEHAVIOR TECHNICIAN (RBT)",
-   "company": "AWC Behavioral Health",
-   "location": "Margate, FL",
-   "area": "broward",
-   "fromMiami": 33,
-   "fromDavie": 13,
-   "payText": "$20 - $24 an hour",
-   "payMin": 20,
-   "payMax": 24,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-11-28T21:18:20.080Z",
-   "snippet": "High school diploma or equivalent; additional education in psychology, education, behavioral health, or a related field preferred.",
-   "url": "https://www.simplyhired.com/job/SHblaAZmY4LA4TQ46ia6gr-KFgmNNmGkqYqRpE8z5SBcL_EiTMGmsw",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Psychology background"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
   },
   {
    "id": "pbs-1091629",
@@ -13745,86 +13271,6 @@
    "firstSeen": "2026-12-25T02:48:28.590Z"
   },
   {
-   "id": "az-5991011568",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Margate, Broward County",
-   "area": "broward",
-   "fromMiami": 33,
-   "fromDavie": 13,
-   "payText": "$45760 - $58240 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-05T07:12:36.000Z",
-   "snippet": "New Patterns ABA FL - Opportunity for Registered Behavior Technician (RBT)! New Patterns ABA FL is looking for caring, devoted, and dependable Registered Behavior Technicians (RBTs) to join our expanding team! This is a great opportunity to make a difference in the lives of children and families. Position Overview: As part of our team, you will work under the guidance and supervision of a Board Certified Behavior Analyst (BCBA) to implement individualized treatment plans and help clients build …",
-   "url": "https://www.adzuna.com/details/5991011568?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Behavior intervention plans",
-     "BCBA supervision"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5990255341",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Pompano Beach, Broward County",
-   "area": "broward",
-   "fromMiami": 33,
-   "fromDavie": 13,
-   "payText": "$39520 - $52000 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time",
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "both",
-   "scheduleHints": [
-    "afternoon shifts (2pm-7pm); some morning school shifts d & m’s missio",
-    "2pm-7pm"
-   ],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Afternoon shifts (2pm-7pm); some morning school shifts D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Pompano Beach, FL is looking to hire a part-time or full-time Registered Behavior Technician (RBT). Do you live in Pompano Beach, Deerfield Beach, Lighthouse Point, or Coconut Creek? Would you like to work close to home? Do you want a team that a…",
-   "url": "https://www.adzuna.com/details/5990255341?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
    "id": "li-4502019440",
    "source": "LinkedIn",
    "sourceKey": "linkedin",
@@ -13871,40 +13317,6 @@
    "firstSeen": "2026-12-23T20:12:54.654Z"
   },
   {
-   "id": "li-4498924329",
-   "source": "LinkedIn",
-   "sourceKey": "linkedin",
-   "direct": false,
-   "title": "Lead Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Pompano Beach, FL",
-   "area": "broward",
-   "fromMiami": 33,
-   "fromDavie": 14,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-05T00:00:00.000Z",
-   "snippet": "",
-   "url": "https://www.linkedin.com/jobs/view/4498924329",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-14T15:58:16.216Z"
-  },
-  {
    "id": "sh-IZfDtHMMTDicF0iR8tJBoUMbcAxqp_1wmRfocRzi0taJ4VB2nfL3WQ",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -13943,44 +13355,50 @@
    "firstSeen": "2026-11-10T14:46:29.626Z"
   },
   {
-   "id": "sh-0eZNe3eN3_RiQc202CDPS3JBP5l4ERpGNdyt6nl4cpfgnnS48pVwww",
+   "id": "sh-PmawS-Tfgdsh2b8-B_vgg0w6LJ54_gB5W0j6nABaaLb9DEXKl7J4mw",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
    "direct": false,
-   "title": "Behavioral Health Technician",
-   "company": "Boca Recovery Center",
-   "location": "Pompano Beach, FL",
+   "title": "Registered Behavior Technician Part Time Morning",
+   "company": "Pediatric Advancement",
+   "location": "Coconut Creek, FL",
    "area": "broward",
-   "fromMiami": 33,
-   "fromDavie": 14,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
+   "fromMiami": 34,
+   "fromDavie": 13,
+   "payText": "$25 - $30 an hour",
+   "payMin": 25,
+   "payMax": 30,
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
-    "full-time"
+    "part-time"
    ],
    "setting": [],
    "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
+   "afternoon": 1,
+   "shift": "morning",
    "scheduleHints": [],
-   "posted": "2026-03-03T05:15:47.356Z",
-   "snippet": "Valid Drivers License in applicable state, with no disciplinary actions. CPR certification required (or must be obtained within 30 days of hire).",
-   "url": "https://www.simplyhired.com/job/0eZNe3eN3_RiQc202CDPS3JBP5l4ERpGNdyt6nl4cpfgnnS48pVwww",
+   "posted": "2026-12-09T15:30:06.258Z",
+   "snippet": "• Overview \n• We are seeking a dedicated and compassionate Registered Behavior Technician (RBT) to join our team. The RBT will work directly with children and individuals with developmental disabilities, including autism, to implement behavior intervention plans under the supervision of a Board Certified Behavior Analyst (BCBA). This role is essential in providing support and guidance to enhance the quality of life for our clients through effective behavioral therapy techniques.\n Responsibilities \n • Implement individualized behavior intervention plans as directed by the supervising BCBA.\n• As",
+   "url": "https://www.simplyhired.com/job/PmawS-Tfgdsh2b8-B_vgg0w6LJ54_gB5W0j6nABaaLb9DEXKl7J4mw",
    "match": {
-    "pct": 50,
+    "pct": 100,
     "covered": [
-     "Driver's license / transportation"
+     "Data collection",
+     "Behavior intervention plans",
+     "HIPAA",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Session notes / documentation",
+     "Experience with children",
+     "Developmental disabilities",
+     "Microsoft Office / technology"
     ],
-    "missing": [
-     "CPR / First Aid"
-    ],
+    "missing": [],
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
+   "firstSeen": "2026-12-13T19:28:22.168Z"
   },
   {
    "id": "sh-W-Zd9gdfFrHT6M__uXQCVtQMeHV4iFxlLPGa2qjQXJ_WAZufBuwwxg",
@@ -14021,44 +13439,6 @@
     "variantLabel": "Master"
    },
    "firstSeen": "2026-12-14T21:06:47.712Z"
-  },
-  {
-   "id": "sh-PmawS-Tfgdsh2b8-B_vgg0w6LJ54_gB5W0j6nABaaLb9DEXKl7J4mw",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Registered Behavior Technician Part Time Morning",
-   "company": "Pediatric Advancement",
-   "location": "Coconut Creek, FL",
-   "area": "broward",
-   "fromMiami": 34,
-   "fromDavie": 13,
-   "payText": "$25 - $30 an hour",
-   "payMin": 25,
-   "payMax": 30,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": "morning",
-   "scheduleHints": [],
-   "posted": "2026-12-09T15:30:06.258Z",
-   "snippet": "Teach social skills, communication strategies, and coping mechanisms to clients in various settings. Excellent communication skills for teaching concepts and…",
-   "url": "https://www.simplyhired.com/job/PmawS-Tfgdsh2b8-B_vgg0w6LJ54_gB5W0j6nABaaLb9DEXKl7J4mw",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Microsoft Office / technology"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-13T19:28:22.168Z"
   },
   {
    "id": "pbs-1091648",
@@ -14112,43 +13492,6 @@
    "firstSeen": "2026-11-07T20:20:26.834Z"
   },
   {
-   "id": "az-5992489628",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavior Technician",
-   "company": "Cultivate",
-   "location": "Coral Springs, Broward County",
-   "area": "broward",
-   "fromMiami": 34,
-   "fromDavie": 13,
-   "payText": "$41600 a year",
-   "payMin": 20,
-   "payMax": 20,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-06T10:15:42.000Z",
-   "snippet": "Here's what we offer: Competitive Pay: $20/ hr A Rewarding Career: Helping kids achieve their goals! Training : Ongoing training and support Culture : Innovative, Creative, and Ethical Growth: RBT Certification and aspiring BCBA program Here's what we need from you: High school diploma (or equivalent) Experience : Childcare, healthcare, or mental health preferred (but we will train the right candidate) Dependability : Consistency and reliability is crucial for the child's success Integrity : Yo…",
-   "url": "https://www.adzuna.com/details/5992489628?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "RBT certification",
-     "BCBA supervision"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T19:14:26.433Z"
-  },
-  {
    "id": "pbs-1091636",
    "source": "Team PBS (company site)",
    "sourceKey": "teampbs",
@@ -14197,181 +13540,51 @@
    "firstSeen": "2026-11-07T20:20:26.834Z"
   },
   {
-   "id": "az-5982796588",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered Behavior Technician RBT",
-   "company": "Fairclough Behavior Services llc",
-   "location": "Coral Springs, Broward County",
-   "area": "broward",
-   "fromMiami": 34,
-   "fromDavie": 13,
-   "payText": "$52000 - $58240 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "part-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 1,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-11-29T14:01:08.000Z",
-   "snippet": "Registered Behavior Technician (RBT) URGENT HIRE Classification: salary Non-Exempt Status – part-time Reports To: BCBA/BCaBA Summary/Objective Responsible for providing intensive behavioral intervention services to clients with Autism Spectrum Disorder and other developmental delays in language, cognitive, adaptive behavior, social-emotional, self-care, fine motor, gross motor and communication development. The behavior therapist is ultimately responsible for direct delivery of the behavioral s…",
-   "url": "https://www.adzuna.com/details/5982796588?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "BCBA supervision"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-5990255359",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Lead Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Margate, Broward County",
-   "area": "broward",
-   "fromMiami": 34,
-   "fromDavie": 13,
-   "payText": "$52000 - $56160 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [
-    "clinic"
-   ],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-04T20:16:13.000Z",
-   "snippet": "Full-time, Monday to Friday, North Broward D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Margate, FL is looking to hire a full-time Lead Registered Behavior Technician (RBT). Would you like to help build a team from the ground up? Do you live in North Broward? Are you ready to be our clinical eyes and ears there? If so, please read on! Join us a…",
-   "url": "https://www.adzuna.com/details/5990255359?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience",
-     "Experience with children"
-    ],
-    "missing": [],
-    "variant": "clinic",
-    "variantLabel": "Clinic"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-6002320373",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavioral Technician",
-   "company": "Broward County Public Schools",
-   "location": "Coral Springs, Broward County",
-   "area": "broward",
-   "fromMiami": 35,
-   "fromDavie": 14,
-   "payText": "",
-   "payMin": 21.13,
-   "payMax": 31.92,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-13T05:17:40.000Z",
-   "snippet": "POSITION GOAL Assist in developing appropriate responses from designated students requiring behavior intervention by implementing specific plans on an individual, small group, or classroom basis, as appropriate, to ensure the safety and dignity of students and staff. ESSENTIAL PERFORMANCE RESPONSIBILITIES The Behavioral Technician shall carry out the performance responsibilities listed below. • Collect data within the school environment. • Assist in data-gathering for Functional Behavior Assess…",
-   "url": "https://www.adzuna.com/details/6002320373?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 80,
-    "covered": [
-     "Data collection",
-     "Bilingual Spanish",
-     "Crisis / safety / de-escalation",
-     "Microsoft Office / technology"
-    ],
-    "missing": [
-     "Group / classroom"
-    ],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-17T05:31:28.261Z",
-   "alsoOn": [
-    "LinkedIn"
-   ]
-  },
-  {
-   "id": "sh-2rvzSNJwn5HS-thNz1gKWkWoIYp2QA0jSY_s-46jg_eZ3nhSDu505g",
+   "id": "sh-FCHS4L1Gr4v09ixKCIzsArF4AnMryHmQ4YAZH-wWCqi2HHv7cUdXCg",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
    "direct": false,
-   "title": "Registered Behavior Technician (RBT) - Margate",
-   "company": "MOD Behavior ABA",
-   "location": "Margate, FL",
+   "title": "Registered Behavior Technician (RBT)",
+   "company": "Day to Day Behavioral Services LLC",
+   "location": "Coral Springs, FL",
    "area": "broward",
    "fromMiami": 35,
    "fromDavie": 14,
-   "payText": "$26 - $30 an hour",
-   "payMin": 26,
-   "payMax": 30,
+   "payText": "$20 - $27 an hour",
+   "payMin": 20,
+   "payMax": 27,
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
     "part-time",
     "full-time"
    ],
-   "setting": [
-    "in-home"
-   ],
-   "bilingual": false,
+   "setting": [],
+   "bilingual": true,
    "afternoon": 1,
    "shift": null,
    "scheduleHints": [],
-   "posted": "2026-10-26T08:28:37.173Z",
-   "snippet": "Job Title: Registered Behavior Technician (RBT) \n Location: Broward, FL\n Who We Are \n At MOD Behavior ABA, we believe our team members are the most important part of our organization-especially our RBTs and BTs! We are a tech-forward, family-focused company dedicated to using proven ABA principles to bring lasting, positive change to the lives of our clients.\n We are currently seeking a qualified, dedicated, and compassionate Registered Behavior Technician (RBT) to provide in-home, school, and community-based Applied Behavioral Analysis (ABA) services. You will be a critical part of our team, ",
-   "url": "https://www.simplyhired.com/job/2rvzSNJwn5HS-thNz1gKWkWoIYp2QA0jSY_s-46jg_eZ3nhSDu505g",
+   "posted": "2026-03-05T17:55:12.393Z",
+   "snippet": "About us: \nWe are professional and supportive.\n Our work environment includes: \n • \nGrowth opportunities.\n• \nSafe work environment.\n• \nOn-the-job training.\nJob Title: Registered Behavior Technician (Coral Springs Area).\n About Us: \nDay to Day Behavioral Services LLC is a leading provider of Applied Behavior Analysis (ABA) therapy services for individuals with autism and other developmental disabilities. We are dedicated to making a positive impact on the lives of our clients and their families by providing high-quality, evidence-based treatment in a supportive and nurturing environment.\n Job D",
+   "url": "https://www.simplyhired.com/job/FCHS4L1Gr4v09ixKCIzsArF4AnMryHmQ4YAZH-wWCqi2HHv7cUdXCg",
    "match": {
-    "pct": 83,
+    "pct": 100,
     "covered": [
      "RBT certification",
      "Driver's license / transportation",
-     "Skill acquisition",
-     "Medicaid",
+     "Data collection",
+     "Behavior intervention plans",
+     "Bilingual Spanish",
      "Autism / ASD experience",
      "BCBA supervision",
-     "Session notes / documentation",
-     "Bachelor's degree",
-     "Psychology background",
-     "Developmental disabilities"
+     "Developmental disabilities",
+     "Microsoft Office / technology"
     ],
-    "missing": [
-     "Level 2 background screening",
-     "Adults"
-    ],
-    "variant": "inhome",
-    "variantLabel": "In-home"
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-25T07:53:58.460Z"
+   "firstSeen": "2026-11-13T09:08:45.246Z"
   },
   {
    "id": "az-5991011664",
@@ -14405,49 +13618,51 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
-   "id": "az-5990255391",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
+   "id": "li-4499105752",
+   "source": "LinkedIn",
+   "sourceKey": "linkedin",
    "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "D & M Behavioral Solutions",
-   "location": "Coral Springs, Broward County",
+   "title": "BEHAVIORAL TECHNICIAN",
+   "company": "Broward County Public Schools",
+   "location": "Coral Springs, FL",
    "area": "broward",
-   "fromMiami": 35,
-   "fromDavie": 14,
-   "payText": "$41600 - $54080 a year",
-   "payMin": null,
-   "payMax": null,
+   "fromMiami": 36,
+   "fromDavie": 15,
+   "payText": "",
+   "payMin": 21.13,
+   "payMax": 31.92,
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
     "full-time"
    ],
    "setting": [],
-   "bilingual": false,
-   "afternoon": 2,
-   "shift": "afternoon",
-   "scheduleHints": [
-    "full-time, 30 hours: school-day and after-school shifts, monday to friday d & m’s mission is to help childre"
-   ],
-   "posted": "2026-12-04T20:16:14.000Z",
-   "snippet": "Full-time, 30 hours: school-day and after-school shifts, Monday to Friday D & M’s mission is to help children with autism and their families build the skills, confidence, and daily routines to thrive at home, at school, and in the community. D & M Behavioral Solutions of Coral Springs, FL is looking to hire a full-time Registered Behavior Technician (RBT). Are you tired of cancellations eating your paycheck? Do you want a full, stable caseload of 30 or more hours a week? Would you like a BCBA w…",
-   "url": "https://www.adzuna.com/details/5990255391?utm_medium=api&utm_source=91329da2",
+   "bilingual": true,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-11T00:00:00.000Z",
+   "snippet": "Requisition ID: 25621\n Work Location: CORAL GLADES HIGH\n City: CORAL SPRINGS\n POSITION GOAL\n Assist in developing appropriate responses from designated students requiring behavior intervention by implementing specific plans on an individual, small group, or classroom basis, as appropriate, to ensure the safety and dignity of students and staff.\n Essential Performance Responsibilities\n The Behavioral Technician shall carry out the performance responsibilities listed below.\n • Collect data within the school environment. \n• Assist in data-gathering for Functional Behavior Assessments. \n• Assist i",
+   "url": "https://www.linkedin.com/jobs/view/4499105752",
    "match": {
-    "pct": 100,
+    "pct": 80,
     "covered": [
-     "Autism / ASD experience",
-     "BCBA supervision",
-     "Experience with children"
+     "Data collection",
+     "Bilingual Spanish",
+     "Crisis / safety / de-escalation",
+     "Microsoft Office / technology"
     ],
-    "missing": [],
+    "missing": [
+     "Group / classroom"
+    ],
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "sh-KIL7dwv3ugfx8UiJfXYt6sFJDfoNiHAJXt5ceBWzJqTyh_oPaS6tQg",
@@ -14494,42 +13709,6 @@
    "firstSeen": "2026-12-07T19:57:27.127Z"
   },
   {
-   "id": "sh-f_odGXtaCYu5TXy9b0bcjb-evx_N3J_5Jq5FgD0jOWVo658NL4nEtg",
-   "source": "SimplyHired / Indeed",
-   "sourceKey": "simplyhired",
-   "direct": false,
-   "title": "Experienced Registered Behavior Technician",
-   "company": "DiverseAbilities Center",
-   "location": "Coral Springs, FL",
-   "area": "broward",
-   "fromMiami": 36,
-   "fromDavie": 15,
-   "payText": "$22 - $30 an hour",
-   "payMin": 22,
-   "payMax": 30,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
-   ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-18T19:55:18.283Z",
-   "snippet": "Support teaching sessions that develop communication skills, social interactions, and adaptive behaviors tailored to each individual’s needs.",
-   "url": "https://www.simplyhired.com/job/f_odGXtaCYu5TXy9b0bcjb-evx_N3J_5Jq5FgD0jOWVo658NL4nEtg",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-22T23:45:00.906Z"
-  },
-  {
    "id": "sh-spJIBPI4XKppxvQ0kxI_cmmX0rZufwhlfhh7SRNYHNu500R5lZn7mg",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -14568,19 +13747,19 @@
    "firstSeen": "2026-12-23T10:00:16.200Z"
   },
   {
-   "id": "sh-FCHS4L1Gr4v09ixKCIzsArF4AnMryHmQ4YAZH-wWCqi2HHv7cUdXCg",
+   "id": "sh-f_odGXtaCYu5TXy9b0bcjb-evx_N3J_5Jq5FgD0jOWVo658NL4nEtg",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
    "direct": false,
-   "title": "Registered Behavior Technician (RBT)",
-   "company": "Day to Day Behavioral Services LLC",
+   "title": "Experienced Registered Behavior Technician",
+   "company": "DiverseAbilities Center",
    "location": "Coral Springs, FL",
    "area": "broward",
    "fromMiami": 36,
    "fromDavie": 15,
-   "payText": "$20 - $27 an hour",
-   "payMin": 20,
-   "payMax": 27,
+   "payText": "$22 - $30 an hour",
+   "payMin": 22,
+   "payMax": 30,
    "hoursMin": null,
    "hoursMax": null,
    "jobTypes": [
@@ -14591,9 +13770,9 @@
    "afternoon": 0,
    "shift": null,
    "scheduleHints": [],
-   "posted": "2026-03-05T17:55:12.393Z",
-   "snippet": "Communicate regularly with parents or caregivers to provide updates on client progress and discuss strategies for generalization of skills.",
-   "url": "https://www.simplyhired.com/job/FCHS4L1Gr4v09ixKCIzsArF4AnMryHmQ4YAZH-wWCqi2HHv7cUdXCg",
+   "posted": "2026-12-18T19:55:18.283Z",
+   "snippet": "Support teaching sessions that develop communication skills, social interactions, and adaptive behaviors tailored to each individual’s needs.",
+   "url": "https://www.simplyhired.com/job/f_odGXtaCYu5TXy9b0bcjb-evx_N3J_5Jq5FgD0jOWVo658NL4nEtg",
    "match": {
     "pct": null,
     "covered": [],
@@ -14601,7 +13780,7 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-11-13T09:08:45.246Z"
+   "firstSeen": "2026-12-22T23:45:00.906Z"
   },
   {
    "id": "pbs-1091649",
@@ -14779,6 +13958,44 @@
    "firstSeen": "2026-12-02T17:03:01.782Z"
   },
   {
+   "id": "sh-me2Ml3h9kmktyv-CMvrYto7swRG8HTf1YdgqLuqb4GJzXV96YdNCfw",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered Behavior Technician",
+   "company": "Lindas Caritas Behavior Services",
+   "location": "Coral Springs, FL",
+   "area": "broward",
+   "fromMiami": 36,
+   "fromDavie": 15,
+   "payText": "",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "contract"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-12-15T19:46:26.035Z",
+   "snippet": "Valid Registered Behavior Technician certification from the Behavior Analyst Certification Board (BACB) or eligibility to obtain certification.",
+   "url": "https://www.simplyhired.com/job/me2Ml3h9kmktyv-CMvrYto7swRG8HTf1YdgqLuqb4GJzXV96YdNCfw",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "RBT certification"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
    "id": "sh-IvoGmivcCsBUD8Nh4IDgCAEYJAkfYTMwWuF_VyPeMKGHBsLXyFKZaQ",
    "source": "SimplyHired / Indeed",
    "sourceKey": "simplyhired",
@@ -14831,42 +14048,6 @@
    "firstSeen": "2026-12-09T02:42:21.088Z"
   },
   {
-   "id": "az-5991011526",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Registered behavior technician",
-   "company": "New Patterns ABA FL",
-   "location": "Parkland, Broward County",
-   "area": "broward",
-   "fromMiami": 38,
-   "fromDavie": 17,
-   "payText": "$45760 - $58240 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-05T07:12:36.000Z",
-   "snippet": "New Patterns ABA FL - Registered Behavior Technician (RBT) New Patterns ABA New Patterns ABA’s mission is to create meaningful and lasting change in the lives of children and families impacted by autism. We do this by hiring passionate, caring professionals who are committed to helping children grow, learn, and thrive. We are currently seeking dedicated Registered Behavior Technicians (RBTs) to work with young children diagnosed with autism. At New Patterns ABA, you’re not just joining another …",
-   "url": "https://www.adzuna.com/details/5991011526?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": 100,
-    "covered": [
-     "Autism / ASD experience"
-    ],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
    "id": "az-6019248115",
    "source": "Adzuna",
    "sourceKey": "adzuna",
@@ -14917,77 +14098,8 @@
    "firstSeen": "2026-12-24T06:24:39.417Z",
    "alsoOn": [
     "LinkedIn"
-   ]
-  },
-  {
-   "id": "az-5986322747",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavioral Health Technician (BHT)",
-   "company": "The Florida House",
-   "location": "Deerfield Beach, Broward County",
-   "area": "broward",
-   "fromMiami": 38,
-   "fromDavie": 19,
-   "payText": "$37440 - $41600 a year",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-02T08:33:22.000Z",
-   "snippet": "Join Our Team as a Behavioral Health Technician (BHT) at FHE Health! About Us FHE Health (\"FHE\") is a nationally recognized behavioral healthcare institution that delivers quality, medically integrated personalized treatment for those suffering from Behavioral Health Disorders. We specialize in addictive disorders and other behavioral health diagnoses such as mood disorders, depression , anxiety , and traumatic disorders . We employ a team of highly qualified, compassionate individuals who shar…",
-   "url": "https://www.adzuna.com/details/5986322747?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
-  },
-  {
-   "id": "az-6006275349",
-   "source": "Adzuna",
-   "sourceKey": "adzuna",
-   "direct": false,
-   "title": "Behavioral Health Technician (35898)",
-   "company": "Odyssey Behavioral Group",
-   "location": "Deerfield Beach, Broward County",
-   "area": "broward",
-   "fromMiami": 38,
-   "fromDavie": 19,
-   "payText": "",
-   "payMin": null,
-   "payMax": null,
-   "hoursMin": null,
-   "hoursMax": null,
-   "jobTypes": [
-    "full-time"
    ],
-   "setting": [],
-   "bilingual": false,
-   "afternoon": 0,
-   "shift": null,
-   "scheduleHints": [],
-   "posted": "2026-12-16T07:00:27.000Z",
-   "snippet": "Description We are currently seeking a Full-Time Behavioral Health Technician (BHT) to join our Partial Hospitalization Program (PHP) and Intensive Outpatient Program (IOP) team. About Us: Our residential treatment program provides hope for clients suffering from mental health and substance use disorders, helping them ensure sustained recovery. Located in beautiful Deerfield Beach, Lifeskills provides a secure and nurturing atmosphere for balanced recovery and healing. Residential treatment pro…",
-   "url": "https://www.adzuna.com/details/6006275349?utm_medium=api&utm_source=91329da2",
-   "match": {
-    "pct": null,
-    "covered": [],
-    "missing": [],
-    "variant": "master",
-    "variantLabel": "Master"
-   },
-   "firstSeen": "2026-12-16T14:07:28.173Z"
+   "stale": true
   },
   {
    "id": "az-6018419792",
@@ -15027,7 +14139,8 @@
     "variant": "clinic",
     "variantLabel": "Clinic"
    },
-   "firstSeen": "2026-12-23T15:07:19.214Z"
+   "firstSeen": "2026-12-23T15:07:19.214Z",
+   "stale": true
   },
   {
    "id": "az-6019423623",
@@ -15065,7 +14178,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "sh-wk12OZNFBP7qZZSqKur1__pEuMV7_Olx85Bq6rwJcpooQjdjiNg9dw",
@@ -15160,6 +14274,45 @@
    "firstSeen": "2026-11-07T20:20:26.834Z"
   },
   {
+   "id": "sh-uwxTM2gOgV88ZFGtvCq8SO2Xe3W2mA4iSxjQo3kDGj7CUf53gRdfBA",
+   "source": "SimplyHired / Indeed",
+   "sourceKey": "simplyhired",
+   "direct": false,
+   "title": "Registered Behavior Technician (RBT)",
+   "company": "My Favorite Therapists",
+   "location": "Deerfield Beach, FL",
+   "area": "broward",
+   "fromMiami": 39,
+   "fromDavie": 19,
+   "payText": "Up to $20 an hour",
+   "payMin": 20,
+   "payMax": 20,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "full-time"
+   ],
+   "setting": [],
+   "bilingual": false,
+   "afternoon": 0,
+   "shift": null,
+   "scheduleHints": [],
+   "posted": "2026-10-15T16:31:35.588Z",
+   "snippet": "Paid 40-hour RBT training + certification. Clear path toward BCBA certification. This is a great opportunity for both entry-level candidates and experienced…",
+   "url": "https://www.simplyhired.com/job/uwxTM2gOgV88ZFGtvCq8SO2Xe3W2mA4iSxjQo3kDGj7CUf53gRdfBA",
+   "match": {
+    "pct": 100,
+    "covered": [
+     "40-hour RBT training",
+     "BCBA supervision"
+    ],
+    "missing": [],
+    "variant": "master",
+    "variantLabel": "Master"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
+  },
+  {
    "id": "pbs-1007111",
    "source": "Team PBS (company site)",
    "sourceKey": "teampbs",
@@ -15206,6 +14359,59 @@
     "variantLabel": "Clinic"
    },
    "firstSeen": "2026-11-07T20:20:26.834Z"
+  },
+  {
+   "id": "li-4505197382",
+   "source": "LinkedIn",
+   "sourceKey": "linkedin",
+   "direct": false,
+   "title": "RBT - Center Based",
+   "company": "Butterfly Effects",
+   "location": "Deerfield Beach, FL",
+   "area": "broward",
+   "fromMiami": 39,
+   "fromDavie": 19,
+   "payText": "",
+   "payMin": null,
+   "payMax": null,
+   "hoursMin": null,
+   "hoursMax": null,
+   "jobTypes": [
+    "part-time"
+   ],
+   "setting": [
+    "clinic"
+   ],
+   "bilingual": false,
+   "afternoon": 2,
+   "shift": "both",
+   "scheduleHints": [
+    "2:30pm-6:00pm",
+    "8am-7pm"
+   ],
+   "posted": "2026-12-22T00:00:00.000Z",
+   "snippet": "Registered Behavior Technician (RBT)\n Deerfield Beach Center\n Required Availability: Monday -Friday / 8-4p & 2:30pm-6:00pm medicaid preferred \n Butterfly Effects' Mission is to make a socially significant change in the lives of children and families by hiring passionate, caring people to serve children and families affected by autism.\nWe are seeking dedicated Registered Behavior Technicians to directly assist children with autism in honing vital skills like communication, social interaction, and self-care. Join us in collaborating with families to execute ABA-based behavior intervention plans.",
+   "url": "https://www.linkedin.com/jobs/view/4505197382",
+   "match": {
+    "pct": 90,
+    "covered": [
+     "RBT certification",
+     "Driver's license / transportation",
+     "Data collection",
+     "Behavior intervention plans",
+     "NET",
+     "Medicaid",
+     "Autism / ASD experience",
+     "BCBA supervision",
+     "Experience with children"
+    ],
+    "missing": [
+     "Level 2 background screening"
+    ],
+    "variant": "clinic",
+    "variantLabel": "Clinic"
+   },
+   "firstSeen": "2026-12-25T13:00:09.215Z"
   },
   {
    "id": "li-4504825527",
@@ -15397,7 +14603,8 @@
     "variant": "master",
     "variantLabel": "Master"
    },
-   "firstSeen": "2026-12-24T06:24:39.417Z"
+   "firstSeen": "2026-12-24T06:24:39.417Z",
+   "stale": true
   },
   {
    "id": "pbs-1033842",
